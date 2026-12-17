@@ -7,8 +7,8 @@ from urllib.request import Request, urlopen
 
 parser = argparse.ArgumentParser(description="Benchmark one Ollama model on labeled research titles.")
 parser.add_argument("--model", default="llama3.2:3b", help="Ollama model tag")
-MODEL = parser.parse_args().modelSECTORS = {
-    "S01": "Water", "S02": "Energy and Renewable Energy",
+MODEL = parser.parse_args().model
+SECTORS = {    "S01": "Water", "S02": "Energy and Renewable Energy",
     "S03": "Health and Medical Sciences", "S04": "Agriculture and Food Security",
     "S05": "Environment and Climate Change", "S06": "Information Technology and AI",
     "S07": "Engineering and Industry", "S08": "Education",
