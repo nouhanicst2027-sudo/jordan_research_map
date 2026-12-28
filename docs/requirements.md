@@ -8,12 +8,20 @@
 | Author | Ayman |
 | Track | Business Information Technology (BIT) |
 | Task ID | BIT-01 |
-| Version | 0.1 |
-| Status | Draft |
-| Date | 2026-12-16 |
+| Version | 0.3 |
+| Status | Updated for review — year range fixed (2016–2026) |
+| Date | 2026-12-28 |
 | Reviewer | Batool |
 
 ---
+
+## 0. Data Scope and Review Decisions
+
+- **Data scope:** الأبحاث الأردنية باللغتين العربية والإنجليزية ضمن طبقات جمع البيانات المحددة في خطة المشروع، مع إزالة التكرار. عينة DS-01 المكونة من 200 عمل لأغراض الاستكشاف والتحقق الأولي وليست كامل بيانات المشروع.
+- **Year range:** النطاق المحدد للمشروع هو 2016–2026 شاملاً سنتي البداية والنهاية، أي 11 سنة نشر تقويمية. يُعتمد حقل publication_year، وتُستبعد تماماً الأعمال التي تقع خارج هذا النطاق، بما فيها أعمال 2027 حتى إن أُنجزت في 2026. يجب تطبيق النطاق على جمع البيانات وتحميلها وتصنيفها وحساب المؤشرات والفلاتر. لا يُفترض اكتمال بيانات سنة 2026؛ يُوثق تاريخ الاستخراج ومدى اكتمال التغطية. هذا التحديد يحل محل نطاق 2016–2025 المفترض في خطة الأسبوع الثاني، بحسب توجيه أيمن في 2026-12-28.
+- **Population:** مجموع الأبحاث العربية والإنجليزية خلال 2016–2026 بحسب الأعداد السنوية في تقرير DS-01 هو 125,497 عملاً قبل التنظيف وإزالة التكرار. لا تدخل أعمال 2027 في هذا العدد ولا في حساب المؤشرات. يُحدد الإجمالي النهائي من الأعمال الفريدة المطابقة للنطاق والفلاتر المعتمدة بعد تنظيف البيانات.
+- **K1 / K2 consistency:** يتبع المؤشران عقد AI-02 في احتساب الأعمال الفريدة، وتطبيق حدود السنوات الشاملة، واستبعاد الأعمال بلا سنة نشر من المؤشرين. لا يفسر غياب بيانات سنة على أنه صفر فعلي.
+- **Sector codes:** القطاعات S01–S12 بالإضافة إلى OTHER. يستخدم UNCLASSIFIED للعرض التحليلي فقط لتمييز الأعمال التي لم تحصل على تصنيف نهائي، وفق التفصيل في K2 والقسم 3.1.
 
 ## 1. User Stories
 
@@ -90,8 +98,9 @@
 
 - **Name:** الإنتاج البحثي السنوي.
 - **Question:** كم ننتج من الأبحاث سنوياً؟
-- **Calculation:** عدد الأبحاث الفريدة لكل سنة نشر.
+- **Calculation:** عدد معرّفات الأبحاث الفريدة لكل سنة نشر معلومة داخل نطاق السنوات المحدد، مع شمول سنة البداية والنهاية واستبعاد الأعمال بلا سنة نشر. يُحسب كل عمل مرة واحدة.
 - **Required Fields:** id, publication_year.
+- **Note:** لا يعني غياب سنة من البيانات أن إنتاجها يساوي صفراً؛ يجب تمييز غياب البيانات عن الصفر الفعلي.
 - **Visualization:** Line Chart.
 - **Calculation Owner:** Batool.
 
@@ -99,8 +108,9 @@
 
 - **Name:** توزيع الأبحاث حسب القطاع.
 - **Question:** أين يتركز البحث العلمي؟
-- **Calculation:** عدد الأبحاث في كل قطاع، ونسبتها من إجمالي الأبحاث × 100.
-- **Required Fields:** id, sector.
+- **Calculation:** عدد الأبحاث الفريدة في كل قطاع أو فئة تحليلية، ونسبتها = (عدد الأبحاث الفريدة في الفئة / إجمالي الأبحاث الفريدة في النطاق نفسه) × 100. يستخدم المقام مجموعة الأعمال ذات سنة النشر المعلومة نفسها التي يعتمدها K1، بعد تطبيق نطاق السنوات المختار؛ ويشمل OTHER وUNCLASSIFIED. يحتسب كل عمل مرة واحدة وفق تصنيفه النهائي، أو ضمن UNCLASSIFIED عند غياب تصنيف نهائي. إذا لم توجد أعمال مطابقة للنطاق، تُعرض حالة عدم توفر بيانات ولا تُجرى قسمة على صفر.
+- **Required Fields:** id, publication_year, final sector identifier (sector_id in the database; sector in the API).
+- **Note:** تعرض الفئتان OTHER وUNCLASSIFIED بصورة منفصلة؛ ولا تجمعان في فئة واحدة. UNCLASSIFIED تسمية تحليلية فقط وليست قطاعاً إضافياً.
 - **Visualization:** Horizontal Bar Chart.
 - **Calculation Owner:** Batool.
 
@@ -232,6 +242,7 @@
 - **Calculation Owner:** Abdulkareem.
 - **Manual Review Owner:** Ayman.
 - **Target:** نسبة الأبحاث المصنفة ضمن "أخرى" أقل من 10%.
+- **Note:** نسبة OTHER مستقلة عن نسبة الأعمال غير المصنفة؛ لا تُحسب UNCLASSIFIED ضمن بسط نسبة OTHER. عند حساب نسبة OTHER على مستوى البيانات المعروضة، يُستخدم إجمالي الأعمال الفريدة في النطاق نفسه، بما فيها الأعمال غير المصنفة. تبقى معالجة غياب التنبؤ أو التصنيف المرجعي في عينة قياس الدقة بحاجة إلى اتفاق فني قبل اعتماد الحساب النهائي.
 
 ### K16 — Data Quality
 
@@ -267,11 +278,16 @@
 | S11 | Social Sciences and Humanities | العلوم الاجتماعية والإنسانية | علم الاجتماع، اللجوء والهجرة، الإعلام، الدراسات الدينية، الأدب، اللغة |
 | S12 | Basic Sciences | العلوم الأساسية | الرياضيات، الفيزياء، الكيمياء، الأحياء |
 
-### 3.1 Other Category
+### 3.1 Other and Unclassified Categories
 
-- الأبحاث التي لا تناسب أي قطاع تصنف ضمن فئة "أخرى".
-- النسبة المستهدفة للأبحاث المصنفة ضمن "أخرى" أقل من 10%.
-- تستخدم هذه النسبة ضمن مؤشرات جودة التصنيف.
+| Code | المعنى | المعاملة |
+|---|---|---|
+| OTHER | أخرى: عمل تمت دراسته وتبين أنه خارج القطاعات الاثني عشر. | تصنيف نهائي مقصود، يظهر مستقلاً في K2 ويُحتسب في نسبة OTHER. |
+| UNCLASSIFIED | غير مصنف: عمل لا يتوفر له تصنيف نهائي بعد. | تسمية تحليلية فقط، تظهر مستقلة في K2؛ ليست معرّف قطاع في جدول القطاعات ولا مخرج تصنيف صالحاً للنموذج. |
+
+- لا يؤدي غياب الملخص أو عدم كفاية الأدلة تلقائياً إلى التصنيف OTHER؛ تُحال الحالات الملتبسة إلى المراجعة وفق دليل التصنيف AI-03.
+- يشمل مقام K2 الفئتين، مع عرض كل فئة منفصلة.
+- النسبة المستهدفة للأبحاث المصنفة ضمن "أخرى" تبقى أقل من 10%، دون خلطها بالأعمال غير المصنفة.
 
 ### 3.2 Deep-Dive Sector: Law and Governance
 
@@ -336,3 +352,17 @@
 لمساعدة صانع القرار على تفسير المؤشرات بصورة صحيحة.
 
 ---
+
+## 5. Revision History and References
+
+| Version | Date | Changes |
+|---|---|---|
+| 0.1 | 2026-12-16 | Initial user stories, KPI definitions and priority sectors. |
+| 0.2 | 2026-12-28 | Clarified data scope, K1 and K2 counting, OTHER and UNCLASSIFIED, and the OTHER quality ratio. Preserved the original 10 user stories, 16 KPIs, 12 priority sectors and 7 law branches. Year range was pending confirmation at this version. |
+| 0.3 | 2026-12-28 | Fixed the inclusive publication-year scope to 2016–2026, excluded 2027 from the project and KPI population, and documented the preliminary in-scope count of 125,497 from DS-01. |
+
+- [BIT-01 — Requirements and KPI definitions, PR #2](https://github.com/nouhanicst2027-sudo/jordan_research_map/pull/2)
+- [AI-02 — API contract](https://github.com/nouhanicst2027-sudo/jordan_research_map/blob/main/docs/api_contract.md)
+- [AI-03 — Labeling guide, PR #6](https://github.com/nouhanicst2027-sudo/jordan_research_map/pull/6)
+- [DS-01 — Data exploration, PR #10](https://github.com/nouhanicst2027-sudo/jordan_research_map/pull/10)
+- Week 2 Plan: Epoch 1, Days 4–6 (Reaching Milestone 1), p. 3 — decisions and year range.
