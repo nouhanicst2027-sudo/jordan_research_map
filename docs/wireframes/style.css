@@ -55,7 +55,7 @@ svg text { font:12px "Segoe UI",Tahoma,sans-serif; fill:var(--muted); }
 .blank { border:1px dashed #b4c7cb; background:#f7faf9; border-radius:8px; padding:13px; margin-top:10px; color:var(--muted); font-size:13px; }
 .blank .pending { margin-bottom:5px; }
 .quality { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:8px; }
-.quality div+div { padding-right:18px; border-right:1px solid var(--border); }
+.quality > div+div { padding-right:18px; border-right:1px solid var(--border); }
 .quality .kpi { margin-left:6px; }
 table { width:100%; border-collapse:collapse; text-align:right; margin-top:12px; font-size:14px; }
 th,td { padding:8px 10px; border-bottom:1px solid var(--border); }
@@ -71,5 +71,14 @@ th { color:var(--muted); background:#f3f7f7; font-weight:600; }
 .input b { color:#fff; background:var(--teal); padding:5px 12px; border-radius:6px; }
 .footer { color:var(--muted); font-size:12px; margin-top:auto; padding-top:13px; display:flex; justify-content:space-between; }
 @media(max-width:900px) { body{grid-template-columns:200px minmax(0,1fr)} main{padding:18px} .three,.chat{grid-template-columns:1fr 1fr} .filters{flex-wrap:wrap} }
-@media(max-width:640px) { body{display:block} nav{grid-template-columns:1fr 1fr} .two,.three,.chat,.quality{grid-template-columns:1fr} .quality div+div{border:0;padding:0} .side-end{display:none} }
+@media(max-width:640px) { body{display:block} nav{grid-template-columns:1fr 1fr} .two,.three,.chat,.quality{grid-template-columns:1fr} .quality > div+div{border:0;padding:0} .side-end{display:none} }
 
+
+
+/* K2: two distinct nonstandard categories; same illustrative denominator in both views. */
+.sector-rows .bar-row { grid-template-columns:minmax(94px,1.1fr) minmax(38px,1.8fr) auto; }
+.sector-rows .other .track span { background:#B48A44; }
+.sector-rows .unclassified .track span { background:#81929C; }
+.sector-columns { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.sector-columns .bar-row { grid-template-columns:minmax(125px,1.3fr) minmax(65px,2fr) auto; }
+@media(max-width:900px){.sector-columns{grid-template-columns:1fr;gap:4px}}

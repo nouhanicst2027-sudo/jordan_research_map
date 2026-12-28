@@ -62,37 +62,66 @@ function table(headers, rows) {
       '</tr>').join("") + '</tbody></table>';
 }
 
-const sectorCounts = [1240, 890, 620, 480];
-const sectorPanel = panel("توزيع الأبحاث حسب القطاع", "K2", "عدد الأعمال وحصتها من إجمالي العينة · قطاعات مختارة",
-  bars(sectors, sectorCounts, 1500, value => number(value) + " · " + (value / 5060 * 100).toFixed(1) + "%") +
-  note('يعرض الرسم عينة من القطاعات المدرجة في BIT-01.'));
+// Illustrative values for the displayed period only; not project statistics.
+const projectRange = "2016–2026";
+const displayRange = "2020–2024";
+const yearCounts = [820,920,970,1110,1240];
+const totalWorks = yearCounts.reduce((sum,count)=>sum+count,0);
+const sectorDistribution = [
+  ["S03","الصحة والعلوم الطبية",1240],["S07","الهندسة والصناعة",890],
+  ["S08","التعليم",620],["S01","المياه",480],["S10","القانون والحوكمة",388],
+  ["UNCLASSIFIED","غير مصنفة",280],["S06","تكنولوجيا المعلومات والذكاء الاصطناعي",270],
+  ["OTHER","أخرى",220],["S09","الاقتصاد والأعمال والريادة",190],
+  ["S05","البيئة والتغير المناخي",130],["S02","الطاقة والطاقة المتجددة",100],
+  ["S04","الزراعة والأمن الغذائي",95],["S11","العلوم الاجتماعية والإنسانية",85],
+  ["S12","العلوم الأساسية",72]
+].sort((a,b)=>b[2]-a[2]||a[0].localeCompare(b[0]));
+const share = count => (100 * count / totalWorks).toFixed(2) + "%";
+const distributionCount = code => sectorDistribution.find(item=>item[0]===code)[2];
+function sectorBars(entries) {
+  return '<div class="rows sector-rows">' + entries.map(([code,label,count]) => {
+    const type = code === "OTHER" ? " other" : code === "UNCLASSIFIED" ? " unclassified" : "";
+    return '<div class="bar-row' + type + '"><span>' + label +
+      '</span><div class="track"><span style="width:' + (count / 1500 * 100) +
+      '%"></span></div><b>' + ltr(number(count) + " · " + share(count)) + '</b></div>';
+  }).join("") + '</div>';
+}
+function sectorPanel(full=false) {
+  const selected = sectorDistribution.filter((item,i)=>i<4||["OTHER","UNCLASSIFIED"].includes(item[0]));
+  const graph = full ? '<div class="sector-columns">' + sectorBars(sectorDistribution.slice(0,7)) +
+    sectorBars(sectorDistribution.slice(7)) + '</div>' : sectorBars(selected);
+  return panel("توزيع الأبحاث حسب القطاع","K2","إجمالي الأعمال في الفترة: " + ltr(number(totalWorks)) +
+    (full ? " · جميع القطاعات والفئتين" : " · أعلى 4 قطاعات والفئتان"),graph +
+    note((full ? "" : "ثمانية قطاعات مسجّلة غير معروضة، لكنها ضمن المقام. ") +
+      "«أخرى»: خارج القطاعات. «غير مصنفة»: بلا تصنيف نهائي."), full ? "wide" : "");
+}
 
 const growth = pending("موضع رسم الأعمدة حسب القطاع. تُعرض القيم بعد تحديد الفترات ومعالجة سنة البداية ذات الإنتاج الصفري.");
 const gap = pending("موضع ترتيب القطاعات بعد اعتماد الأوزان والتطبيع ومعالجة القيم الناقصة.");
 
 function overview() {
   return '<div class="grid three">' +
-    panel("الإنتاج البحثي السنوي", "K1", "عدد الأعمال البحثية الفريدة لكل سنة",
-      trend([820,920,970,1110,1240],1500,[0,500,1000,1500])) +
-    sectorPanel +
+    panel("الإنتاج البحثي السنوي", "K1", "إجمالي الأعمال الفريدة في الفترة: " + ltr(number(totalWorks)),
+      trend(yearCounts,1500,[0,500,1000,1500])) +
+    sectorPanel() +
     panel("معدل النمو السنوي المركب", "K3", "مقارنة النمو حسب القطاع", growth) +
     panel("التعاون البحثي المحلي", "K8", "حصة الأعمال المشتركة محلياً", metric("21%", "أعمال تربط مؤسستين أردنيتين أو أكثر")) +
     panel("التعاون البحثي الدولي", "K9", "حصة الأعمال ذات التعاون الدولي", metric("31%", "أعمال شاركت فيها مؤسسة خارج الأردن")) +
     panel("مؤشر الفجوة البحثية", "K12", "مقارنة الفجوة المركبة حسب القطاع", gap) +
     panel("عن البيانات", "", "ملخص جودة البيانات والتصنيف",
       '<div class="quality"><div><h3>' + badge("K15") + 'دقة التصنيف</h3>' +
-      note("موضع نسبة التطابق مع المراجعة اليدوية وحصة «أخرى». بانتظار نتائج العينة وإقرار معاملة الحالات المفقودة.") +
+      note("دقة التصنيف: بانتظار تقييم العينة المراجعة يدوياً. حصة «أخرى» " + ltr(share(distributionCount("OTHER"))) + "، وحصة «غير مصنفة» " + ltr(share(distributionCount("UNCLASSIFIED"))) + " في المثال الافتراضي؛ الفئتان منفصلتان.") +
       '</div><div><h3>' + badge("K16") + 'جودة البيانات</h3>' +
       bars(["الملخص", "الانتماء المؤسسي", "التصنيف الموضوعي"],[18,9,5],100,value=>value+"%") +
       note("نسب النقص التوضيحية لكل حقل على حدة.") + '</div></div>', "wide") + '</div>';
 }
 
 function sectorPage() {
-  return '<div class="grid two">' + sectorPanel +
+  return '<div class="grid two">' + sectorPanel(true) +
     panel("لغة النشر العلمي", "K4", "مثال يقارن حصتي العربية والإنجليزية ضمن كل قطاع",
       stacked(sectors, [[26,74],[18,82],[61,39],[33,67]], ["26% / 74%","18% / 82%","61% / 39%","33% / 67%"]) +
       legend([["العربية","var(--teal)"],["الإنجليزية","var(--blue)"]]) +
-      note("النطاق المعروض عربي وإنجليزي. تُراجع معاملة اللغات الأخرى وغير المحددة.")) +
+      note("النطاق المعتمد عربي وإنجليزي فقط؛ اللغات الأخرى وغير المحددة خارج نطاق العرض.")) +
     panel("الوصول المفتوح حسب القطاع", "K7", "الأشرطة توزّع جميع الأعمال حسب حالة الوصول",
       stacked(sectors, [[52,38,10],[42,48,10],[59,30,11],[47,43,10]],
         ["58%","47%","66%","52%"]) +
@@ -100,7 +129,7 @@ function sectorPage() {
       note("النسبة بجانب كل شريط هي حصة الوصول المفتوح من الأعمال ذات الحالة المعروفة فقط."), "access-state") +
     panel("المجلات الأردنية والدولية", "K11", "مكان المقارنة حسب القطاع",
       pending("موضع أعمدة مكدّسة للمجلات الأردنية والدولية والحالات غير المعروفة. يلزم التحقق من إثراء بلد المصدر واعتماد قاعدة التصنيف.")) +
-    panel("النمو حسب القطاع", "K3", "التفصيل بحسب الفترة المختارة", growth, "wide") + '</div>';
+    panel("النمو حسب القطاع", "K3", "التفصيل بحسب الفترة المختارة", growth) + '</div>';
 }
 
 function institutions() {
@@ -146,7 +175,7 @@ function law() {
     panel("توزيع الأبحاث القانونية حسب الفروع", "K13", "مثال شكلي لعدد الأعمال في كل سنة قبل اعتماد قائمة الفروع والتصنيف.",
       chart + legend(branches.map((label,i)=>[label,branchColors[i]]))) +
     panel("الموضوعات الدستورية قليلة الأبحاث", "K14", "قاعدة الخطة الرسمية: أقل من 5 أبحاث خلال 10 سنوات.",
-      pending("تحتاج حدود السنوات الدقيقة وآلية التصنيف والقائمة المرجعية للموضوعات إلى مراجعة الفريق.") +
+      pending("نافذة K14 عشر سنوات مستقلة عن مثال فلتر الفترة. تحتاج حدودها الدقيقة وآلية التصنيف والقائمة المرجعية إلى مراجعة الفريق.") +
       table(["الموضوع الدستوري","عدد الأعمال"],[["موضع اسم الموضوع","—"],["موضع اسم الموضوع","—"]]) +
       note("قلة الأعمال المفهرسة تتأثر بتغطية البيانات والتصنيف.")) +
     '</div>';
@@ -185,7 +214,7 @@ function render() {
   const filter = (label,value,arrow=true) => '<div class="filter"><small>' + label + '</small><b>' +
     (arrow ? '<i>⌄</i>' : '') + value + '</b></div>';
   const filters = index === 6 ? "" : '<section class="filters" aria-label="معاينة الفلاتر">' +
-    '<span class="filter-label">نطاق العرض</span>' + filter("السنة",ltr("2020–2024")) +
+    '<span class="filter-label">نطاق العرض</span>' + filter("الفترة المعروضة",ltr(displayRange)) +
     filter("القطاع",index === 4 ? "القانون والحوكمة" : "جميع القطاعات",index !== 4) +
     filter("اللغة","العربية والإنجليزية") + '</section>';
   document.title = title + " | BIT-03";
@@ -194,13 +223,14 @@ function render() {
     '<small>المجلس الأعلى للعلوم والتكنولوجيا</small></div></div><nav aria-label="صفحات اللوحة">' +
     pages.map(([id,label,,icon]) => '<a href="#' + id + '"' + (slug === id ? ' aria-current="page"' : '') +
       '><span class="nav-ico" aria-hidden="true">' + icon + '</span>' + label + '</a>').join("") +
-    '</nav><div class="side-end"><strong dir="ltr">BIT-03 · Epoch 1</strong><br>مسودة للمراجعة</div>';
+    '</nav><div class="side-end"><strong dir="ltr">BIT-03 · Epoch 1</strong><br>التصميم المحدث للمراجعة</div>';
   document.querySelector("#page").innerHTML =
-    '<header class="top"><span>لوحة مؤشرات البحث العلمي</span><span class="sample">بيانات افتراضية لأغراض التصميم</span></header>' +
+    '<header class="top"><span>لوحة مؤشرات البحث العلمي · نطاق المشروع: ' + ltr(projectRange) + '</span><span class="sample">بيانات افتراضية لأغراض التصميم</span></header>' +
     '<div class="hero"><h1>' + title + '</h1><p>' + description + '</p></div>' + filters + views[index]() +
-    '<footer class="footer"><span>المصدر المخطط للبيانات: OpenAlex</span><span>التصميم الأولي · للمراجعة</span></footer>';
+    '<footer class="footer"><span>المصدر المخطط للبيانات: OpenAlex</span><span>التصميم المحدث · v0.2</span></footer>';
 }
 
 window.addEventListener("hashchange", render);
 render();
+
 
