@@ -1,0 +1,254 @@
+subfield_id,subfield_name,layer1_work_count,status
+https://openalex.org/subfields/1100,General Agricultural and Biological Sciences,81,observed
+https://openalex.org/subfields/1102,Agronomy and Crop Science,122,observed
+https://openalex.org/subfields/1103,Animal Science and Zoology,440,observed
+https://openalex.org/subfields/1104,Aquatic Science,47,observed
+https://openalex.org/subfields/1105,"Ecology, Evolution, Behavior and Systematics",86,observed
+https://openalex.org/subfields/1106,Food Science,845,observed
+https://openalex.org/subfields/1107,Forestry,18,observed
+https://openalex.org/subfields/1108,Horticulture,0,not_observed
+https://openalex.org/subfields/1109,Insect Science,160,observed
+https://openalex.org/subfields/1110,Plant Science,1489,observed
+https://openalex.org/subfields/1111,Soil Science,231,observed
+https://openalex.org/subfields/1200,General Arts and Humanities,2,observed
+https://openalex.org/subfields/1202,History,251,observed
+https://openalex.org/subfields/1203,Language and Linguistics,1903,observed
+https://openalex.org/subfields/1204,Archeology (arts and humanities),526,observed
+https://openalex.org/subfields/1205,Classics,13,observed
+https://openalex.org/subfields/1206,Conservation,77,observed
+https://openalex.org/subfields/1207,History and Philosophy of Science,22,observed
+https://openalex.org/subfields/1208,Literature and Literary Theory,1363,observed
+https://openalex.org/subfields/1209,Museology,31,observed
+https://openalex.org/subfields/1210,Music,60,observed
+https://openalex.org/subfields/1211,Philosophy,103,observed
+https://openalex.org/subfields/1212,Religious studies,1247,observed
+https://openalex.org/subfields/1213,Visual Arts and Performing Arts,227,observed
+https://openalex.org/subfields/1302,Aging,6,observed
+https://openalex.org/subfields/1303,Biochemistry,95,observed
+https://openalex.org/subfields/1304,Biophysics,58,observed
+https://openalex.org/subfields/1305,Biotechnology,63,observed
+https://openalex.org/subfields/1306,Cancer Research,539,observed
+https://openalex.org/subfields/1307,Cell Biology,219,observed
+https://openalex.org/subfields/1308,Clinical Biochemistry,48,observed
+https://openalex.org/subfields/1309,Developmental Biology,12,observed
+https://openalex.org/subfields/1310,Endocrinology,31,observed
+https://openalex.org/subfields/1311,Genetics,420,observed
+https://openalex.org/subfields/1312,Molecular Biology,1230,observed
+https://openalex.org/subfields/1313,Molecular Medicine,45,observed
+https://openalex.org/subfields/1314,Physiology,24,observed
+https://openalex.org/subfields/1315,Structural Biology,10,observed
+https://openalex.org/subfields/1402,Accounting,2057,observed
+https://openalex.org/subfields/1403,Business and International Management,68,observed
+https://openalex.org/subfields/1404,Management Information Systems,1049,observed
+https://openalex.org/subfields/1405,Management of Technology and Innovation,479,observed
+https://openalex.org/subfields/1406,Marketing,1850,observed
+https://openalex.org/subfields/1407,Organizational Behavior and Human Resource Management,1661,observed
+https://openalex.org/subfields/1408,Strategy and Management,1812,observed
+https://openalex.org/subfields/1409,"Tourism, Leisure and Hospitality Management",382,observed
+https://openalex.org/subfields/1410,Industrial relations,21,observed
+https://openalex.org/subfields/1502,Bioengineering,0,not_observed
+https://openalex.org/subfields/1503,Catalysis,49,observed
+https://openalex.org/subfields/1504,Chemical Health and Safety,14,observed
+https://openalex.org/subfields/1506,Filtration and Separation,72,observed
+https://openalex.org/subfields/1507,Fluid Flow and Transfer Processes,913,observed
+https://openalex.org/subfields/1508,Process Chemistry and Technology,41,observed
+https://openalex.org/subfields/1602,Analytical Chemistry,440,observed
+https://openalex.org/subfields/1603,Electrochemistry,32,observed
+https://openalex.org/subfields/1604,Inorganic Chemistry,287,observed
+https://openalex.org/subfields/1605,Organic Chemistry,1063,observed
+https://openalex.org/subfields/1606,Physical and Theoretical Chemistry,181,observed
+https://openalex.org/subfields/1607,Spectroscopy,78,observed
+https://openalex.org/subfields/1702,Artificial Intelligence,3913,observed
+https://openalex.org/subfields/1703,Computational Theory and Mathematics,325,observed
+https://openalex.org/subfields/1704,Computer Graphics and Computer-Aided Design,92,observed
+https://openalex.org/subfields/1705,Computer Networks and Communications,3232,observed
+https://openalex.org/subfields/1706,Computer Science Applications,204,observed
+https://openalex.org/subfields/1707,Computer Vision and Pattern Recognition,1905,observed
+https://openalex.org/subfields/1708,Hardware and Architecture,335,observed
+https://openalex.org/subfields/1709,Human-Computer Interaction,242,observed
+https://openalex.org/subfields/1710,Information Systems,3338,observed
+https://openalex.org/subfields/1711,Signal Processing,205,observed
+https://openalex.org/subfields/1712,Software,472,observed
+https://openalex.org/subfields/1800,General Decision Sciences,30,observed
+https://openalex.org/subfields/1802,Information Systems and Management,1174,observed
+https://openalex.org/subfields/1803,Management Science and Operations Research,1767,observed
+https://openalex.org/subfields/1804,"Statistics, Probability and Uncertainty",108,observed
+https://openalex.org/subfields/1902,Atmospheric Science,105,observed
+https://openalex.org/subfields/1904,Earth-Surface Processes,83,observed
+https://openalex.org/subfields/1906,Geochemistry and Petrology,112,observed
+https://openalex.org/subfields/1907,Geology,159,observed
+https://openalex.org/subfields/1908,Geophysics,116,observed
+https://openalex.org/subfields/1910,Oceanography,30,observed
+https://openalex.org/subfields/1911,Paleontology,90,observed
+https://openalex.org/subfields/1912,Space and Planetary Science,7,observed
+https://openalex.org/subfields/2000,"General Economics, Econometrics and Finance",413,observed
+https://openalex.org/subfields/2002,Economics and Econometrics,1283,observed
+https://openalex.org/subfields/2003,Finance,970,observed
+https://openalex.org/subfields/2100,General Energy,25,observed
+https://openalex.org/subfields/2102,Energy Engineering and Power Technology,299,observed
+https://openalex.org/subfields/2103,Fuel Technology,265,observed
+https://openalex.org/subfields/2104,Nuclear Energy and Engineering,34,observed
+https://openalex.org/subfields/2105,"Renewable Energy, Sustainability and the Environment",1683,observed
+https://openalex.org/subfields/2200,General Engineering,1,observed
+https://openalex.org/subfields/2202,Aerospace Engineering,276,observed
+https://openalex.org/subfields/2203,Automotive Engineering,302,observed
+https://openalex.org/subfields/2204,Biomedical Engineering,740,observed
+https://openalex.org/subfields/2205,Civil and Structural Engineering,1675,observed
+https://openalex.org/subfields/2206,Computational Mechanics,389,observed
+https://openalex.org/subfields/2207,Control and Systems Engineering,1273,observed
+https://openalex.org/subfields/2208,Electrical and Electronic Engineering,4402,observed
+https://openalex.org/subfields/2209,Industrial and Manufacturing Engineering,832,observed
+https://openalex.org/subfields/2210,Mechanical Engineering,1119,observed
+https://openalex.org/subfields/2211,Mechanics of Materials,318,observed
+https://openalex.org/subfields/2212,Ocean Engineering,54,observed
+https://openalex.org/subfields/2213,"Safety, Risk, Reliability and Quality",356,observed
+https://openalex.org/subfields/2214,Media Technology,19,observed
+https://openalex.org/subfields/2215,Building and Construction,1363,observed
+https://openalex.org/subfields/2216,Architecture,136,observed
+https://openalex.org/subfields/2302,Ecological Modeling,5,observed
+https://openalex.org/subfields/2303,Ecology,148,observed
+https://openalex.org/subfields/2304,Environmental Chemistry,39,observed
+https://openalex.org/subfields/2305,Environmental Engineering,496,observed
+https://openalex.org/subfields/2306,Global and Planetary Change,273,observed
+https://openalex.org/subfields/2307,"Health, Toxicology and Mutagenesis",288,observed
+https://openalex.org/subfields/2308,"Management, Monitoring, Policy and Law",185,observed
+https://openalex.org/subfields/2309,Nature and Landscape Conservation,23,observed
+https://openalex.org/subfields/2310,Pollution,277,observed
+https://openalex.org/subfields/2311,Waste Management and Disposal,359,observed
+https://openalex.org/subfields/2312,Water Science and Technology,1190,observed
+https://openalex.org/subfields/2402,Applied Microbiology and Biotechnology,105,observed
+https://openalex.org/subfields/2403,Immunology,274,observed
+https://openalex.org/subfields/2404,Microbiology,139,observed
+https://openalex.org/subfields/2405,Parasitology,155,observed
+https://openalex.org/subfields/2406,Virology,128,observed
+https://openalex.org/subfields/2500,General Materials Science,37,observed
+https://openalex.org/subfields/2502,Biomaterials,586,observed
+https://openalex.org/subfields/2503,Ceramics and Composites,203,observed
+https://openalex.org/subfields/2504,"Electronic, Optical and Magnetic Materials",568,observed
+https://openalex.org/subfields/2505,Materials Chemistry,2536,observed
+https://openalex.org/subfields/2506,Metals and Alloys,119,observed
+https://openalex.org/subfields/2507,Polymers and Plastics,414,observed
+https://openalex.org/subfields/2508,"Surfaces, Coatings and Films",73,observed
+https://openalex.org/subfields/2602,Algebra and Number Theory,331,observed
+https://openalex.org/subfields/2604,Applied Mathematics,1549,observed
+https://openalex.org/subfields/2605,Computational Mathematics,3,observed
+https://openalex.org/subfields/2607,Discrete Mathematics and Combinatorics,145,observed
+https://openalex.org/subfields/2608,Geometry and Topology,932,observed
+https://openalex.org/subfields/2610,Mathematical Physics,184,observed
+https://openalex.org/subfields/2611,Modeling and Simulation,1165,observed
+https://openalex.org/subfields/2612,Numerical Analysis,144,observed
+https://openalex.org/subfields/2613,Statistics and Probability,675,observed
+https://openalex.org/subfields/2614,Theoretical Computer Science,56,observed
+https://openalex.org/subfields/2702,Anatomy,13,observed
+https://openalex.org/subfields/2703,Anesthesiology and Pain Medicine,256,observed
+https://openalex.org/subfields/2704,Biochemistry (medical),124,observed
+https://openalex.org/subfields/2705,Cardiology and Cardiovascular Medicine,1493,observed
+https://openalex.org/subfields/2706,Critical Care and Intensive Care Medicine,292,observed
+https://openalex.org/subfields/2707,Complementary and alternative medicine,255,observed
+https://openalex.org/subfields/2708,Dermatology,322,observed
+https://openalex.org/subfields/2711,Emergency Medicine,217,observed
+https://openalex.org/subfields/2712,"Endocrinology, Diabetes and Metabolism",1145,observed
+https://openalex.org/subfields/2713,Epidemiology,546,observed
+https://openalex.org/subfields/2714,Family Practice,142,observed
+https://openalex.org/subfields/2715,Gastroenterology,474,observed
+https://openalex.org/subfields/2716,Genetics (clinical),114,observed
+https://openalex.org/subfields/2717,Geriatrics and Gerontology,212,observed
+https://openalex.org/subfields/2718,Health Informatics,436,observed
+https://openalex.org/subfields/2720,Hematology,765,observed
+https://openalex.org/subfields/2721,Hepatology,279,observed
+https://openalex.org/subfields/2723,Immunology and Allergy,22,observed
+https://openalex.org/subfields/2724,Internal Medicine,166,observed
+https://openalex.org/subfields/2725,Infectious Diseases,1235,observed
+https://openalex.org/subfields/2726,Microbiology (medical),184,observed
+https://openalex.org/subfields/2727,Nephrology,321,observed
+https://openalex.org/subfields/2728,Clinical Neurology,1101,observed
+https://openalex.org/subfields/2729,Obstetrics and Gynecology,317,observed
+https://openalex.org/subfields/2730,Oncology,2099,observed
+https://openalex.org/subfields/2731,Ophthalmology,669,observed
+https://openalex.org/subfields/2732,Orthopedics and Sports Medicine,445,observed
+https://openalex.org/subfields/2733,Otorhinolaryngology,152,observed
+https://openalex.org/subfields/2734,Pathology and Forensic Medicine,233,observed
+https://openalex.org/subfields/2735,"Pediatrics, Perinatology and Child Health",448,observed
+https://openalex.org/subfields/2736,Pharmacology (medical),324,observed
+https://openalex.org/subfields/2737,Physiology (medical),446,observed
+https://openalex.org/subfields/2738,Psychiatry and Mental health,527,observed
+https://openalex.org/subfields/2739,"Public Health, Environmental and Occupational Health",2466,observed
+https://openalex.org/subfields/2740,Pulmonary and Respiratory Medicine,788,observed
+https://openalex.org/subfields/2741,"Radiology, Nuclear Medicine and Imaging",791,observed
+https://openalex.org/subfields/2742,Rehabilitation,162,observed
+https://openalex.org/subfields/2743,Reproductive Medicine,346,observed
+https://openalex.org/subfields/2745,Rheumatology,221,observed
+https://openalex.org/subfields/2746,Surgery,2140,observed
+https://openalex.org/subfields/2747,Transplantation,23,observed
+https://openalex.org/subfields/2748,Urology,519,observed
+https://openalex.org/subfields/2802,Behavioral Neuroscience,22,observed
+https://openalex.org/subfields/2803,Biological Psychiatry,10,observed
+https://openalex.org/subfields/2804,Cellular and Molecular Neuroscience,157,observed
+https://openalex.org/subfields/2805,Cognitive Neuroscience,445,observed
+https://openalex.org/subfields/2806,Developmental Neuroscience,16,observed
+https://openalex.org/subfields/2807,Endocrine and Autonomic Systems,61,observed
+https://openalex.org/subfields/2808,Neurology,128,observed
+https://openalex.org/subfields/2809,Sensory Systems,61,observed
+https://openalex.org/subfields/2910,"Issues, ethics and legal aspects",61,observed
+https://openalex.org/subfields/2911,Leadership and Management,120,observed
+https://openalex.org/subfields/2916,Nutrition and Dietetics,502,observed
+https://openalex.org/subfields/2922,Research and Theory,362,observed
+https://openalex.org/subfields/3002,Drug Discovery,415,observed
+https://openalex.org/subfields/3003,Pharmaceutical Science,623,observed
+https://openalex.org/subfields/3004,Pharmacology,326,observed
+https://openalex.org/subfields/3005,Toxicology,237,observed
+https://openalex.org/subfields/3102,Acoustics and Ultrasonics,32,observed
+https://openalex.org/subfields/3103,Astronomy and Astrophysics,261,observed
+https://openalex.org/subfields/3104,Condensed Matter Physics,107,observed
+https://openalex.org/subfields/3105,Instrumentation,39,observed
+https://openalex.org/subfields/3106,Nuclear and High Energy Physics,336,observed
+https://openalex.org/subfields/3107,"Atomic and Molecular Physics, and Optics",536,observed
+https://openalex.org/subfields/3108,Radiation,320,observed
+https://openalex.org/subfields/3109,Statistical and Nonlinear Physics,622,observed
+https://openalex.org/subfields/3200,General Psychology,1,observed
+https://openalex.org/subfields/3202,Applied Psychology,191,observed
+https://openalex.org/subfields/3203,Clinical Psychology,1666,observed
+https://openalex.org/subfields/3204,Developmental and Educational Psychology,1081,observed
+https://openalex.org/subfields/3205,Experimental and Cognitive Psychology,575,observed
+https://openalex.org/subfields/3206,Neuropsychology and Physiological Psychology,24,observed
+https://openalex.org/subfields/3207,Social Psychology,753,observed
+https://openalex.org/subfields/3300,General Social Sciences,22,observed
+https://openalex.org/subfields/3302,Archeology,47,observed
+https://openalex.org/subfields/3303,Development,43,observed
+https://openalex.org/subfields/3304,Education,5606,observed
+https://openalex.org/subfields/3305,"Geography, Planning and Development",152,observed
+https://openalex.org/subfields/3306,Health,623,observed
+https://openalex.org/subfields/3307,Human Factors and Ergonomics,169,observed
+https://openalex.org/subfields/3308,Law,1903,observed
+https://openalex.org/subfields/3309,Library and Information Sciences,333,observed
+https://openalex.org/subfields/3310,Linguistics and Language,682,observed
+https://openalex.org/subfields/3311,Safety Research,96,observed
+https://openalex.org/subfields/3312,Sociology and Political Science,2120,observed
+https://openalex.org/subfields/3313,Transportation,210,observed
+https://openalex.org/subfields/3314,Anthropology,46,observed
+https://openalex.org/subfields/3315,Communication,532,observed
+https://openalex.org/subfields/3316,Cultural Studies,120,observed
+https://openalex.org/subfields/3317,Demography,88,observed
+https://openalex.org/subfields/3318,Gender Studies,328,observed
+https://openalex.org/subfields/3319,Life-span and Life-course Studies,20,observed
+https://openalex.org/subfields/3320,Political Science and International Relations,911,observed
+https://openalex.org/subfields/3321,Public Administration,56,observed
+https://openalex.org/subfields/3322,Urban Studies,304,observed
+https://openalex.org/subfields/3402,Equine,5,observed
+https://openalex.org/subfields/3404,Small Animals,27,observed
+https://openalex.org/subfields/3500,General Dentistry,653,observed
+https://openalex.org/subfields/3504,Oral Surgery,514,observed
+https://openalex.org/subfields/3505,Orthodontics,135,observed
+https://openalex.org/subfields/3506,Periodontics,134,observed
+https://openalex.org/subfields/3600,General Health Professions,677,observed
+https://openalex.org/subfields/3603,Complementary and Manual Therapy,9,observed
+https://openalex.org/subfields/3604,Emergency Medical Services,64,observed
+https://openalex.org/subfields/3605,Health Information Management,654,observed
+https://openalex.org/subfields/3607,Medical Laboratory Technology,35,observed
+https://openalex.org/subfields/3608,Medical Terminology,2,observed
+https://openalex.org/subfields/3609,Occupational Therapy,97,observed
+https://openalex.org/subfields/3611,Pharmacy,317,observed
+https://openalex.org/subfields/3612,"Physical Therapy, Sports Therapy and Rehabilitation",338,observed
+https://openalex.org/subfields/3614,Radiological and Ultrasound Technology,0,not_observed
+https://openalex.org/subfields/3616,Speech and Hearing,113,observed
+,unknown,109,no_primary_subfield
