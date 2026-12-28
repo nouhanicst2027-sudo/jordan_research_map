@@ -8,7 +8,7 @@
 | Version | 0.3 — Aligned with DS-03 schema v1.0 |
 | Date | 2026-12-28 |
 | Scope | 17 relational tables, PostgreSQL 17 |
-| Companion | docs/erd.png; editable source: docs/erd.dbml |
+| Companion | docs/erd.png |
 | Inputs | Full Training Plan; BIT-01 requirements.md v0.3; DS-01 data_profile.md and works_200.json; AI-02 API contract; AI-03 labeling guide; DS-03 database/schema.sql (PR #11) |
 | Status | Design aligned with the submitted DS-03 implementation; team review and merge pending |
 
