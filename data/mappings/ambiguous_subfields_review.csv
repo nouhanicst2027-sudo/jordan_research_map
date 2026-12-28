@@ -1,0 +1,57 @@
+﻿subfield_id,subfield_name,sector_id,sector_name_ar,ambiguous,sample_work_count,reason,layer1_work_count,mapping_origin
+https://openalex.org/subfields/3312,Sociology and Political Science,,,true,4,يجمع المجال صراحةً بين علم الاجتماع ودراسة السياسة والحوكمة (S11 وS10).,2120,v0.1_sample
+https://openalex.org/subfields/2105,"Renewable Energy, Sustainability and the Environment",,,true,2,يجمع المجال صراحةً بين الطاقة المتجددة والاستدامة والبيئة (S02 وS05).,1683,v0.1_sample
+https://openalex.org/subfields/1110,Plant Science,,,true,2,يشمل المجال أبحاث المحاصيل وعلم النبات الأساسي (S04 وS12).,1489,v0.1_sample
+https://openalex.org/subfields/1802,Information Systems and Management,,,true,3,يجمع المجال بين نظم المعلومات وممارسات الإدارة واتخاذ القرار (S06 وS09).,1174,v0.1_sample
+https://openalex.org/subfields/3204,Developmental and Educational Psychology,,,true,0,علم النفس النمائي والتربوي يجمع بين التعليم وعلم النفس. القطاعات المحتملة: S08 وS11.,1081,v0.2_proposed
+https://openalex.org/subfields/1404,Management Information Systems,,,true,3,يجمع المجال بين إدارة الأعمال ونظم المعلومات والتحول الرقمي (S09 وS06).,1049,v0.1_sample
+https://openalex.org/subfields/3320,Political Science and International Relations,,,true,3,يشمل المجال الحوكمة والسياسة العامة وكذلك الدراسات السياسية والدولية الأوسع (S10 وS11).,911,v0.1_sample
+https://openalex.org/subfields/2204,Biomedical Engineering,,,true,2,تتقاطع هندسة الأجهزة والمواد الطبية مع تطبيقاتها الصحية (S07 وS03).,740,v0.1_sample
+https://openalex.org/subfields/2502,Biomaterials,,,true,1,قد يكون التركيز على خصائص المواد الحيوية وتصنيعها أو تطبيقاتها الطبية (S07 وS03).,586,v0.1_sample
+https://openalex.org/subfields/2305,Environmental Engineering,,,true,3,يشمل المجال معالجة المياه والصرف والتحكم في التلوث وتصميم الأنظمة الهندسية (S01 وS05 وS07).,496,v0.1_sample
+https://openalex.org/subfields/2805,Cognitive Neuroscience,,,true,0,علم الأعصاب السلوكي والمعرفي يتقاطع مع الصحة وعلم النفس والآليات العصبية الأساسية. القطاعات المحتملة: S03 وS11 وS12.,445,v0.2_proposed
+https://openalex.org/subfields/1103,Animal Science and Zoology,,,true,1,يجمع المجال بين الإنتاج الحيواني وعلم الحيوان الأساسي (S04 وS12).,440,v0.1_sample
+https://openalex.org/subfields/1703,Computational Theory and Mathematics,,,true,0,نظرية الحوسبة والرياضيات تجمع بين المجالين. القطاعات المحتملة: S06 وS12.,325,v0.2_proposed
+https://openalex.org/subfields/3108,Radiation,,,true,0,الإشعاع يتقاطع مع الطاقة والتطبيقات الطبية والفيزياء. القطاعات المحتملة: S02 وS03 وS12.,320,v0.2_proposed
+https://openalex.org/subfields/3322,Urban Studies,,,true,1,تتداخل الدراسات الحضرية مع التخطيط الهندسي والحوكمة والبحوث الاجتماعية (S07 وS10 وS11).,304,v0.1_sample
+https://openalex.org/subfields/2307,"Health, Toxicology and Mutagenesis",,,true,1,يجمع المجال بين الصحة والسمية الناتجة عن التعرض البيئي (S03 وS05).,288,v0.1_sample
+https://openalex.org/subfields/3005,Toxicology,,,true,1,تشمل السمية تقييم العقاقير والتعرض البيئي (S03 وS05).,237,v0.1_sample
+https://openalex.org/subfields/1111,Soil Science,,,true,0,علوم التربة تشمل خصوبة المحاصيل وتلوث التربة والبيئة. القطاعات المحتملة: S04 وS05.,231,v0.2_proposed
+https://openalex.org/subfields/3313,Transportation,,,true,1,تتقاطع أبحاث النقل بين البنية التحتية واقتصاد النقل والتنقل الحضري (S07 وS09 وS11).,210,v0.1_sample
+https://openalex.org/subfields/1711,Signal Processing,,,true,0,معالجة الإشارات تتقاطع مع الخوارزميات والأنظمة الهندسية. القطاعات المحتملة: S06 وS07.,205,v0.2_proposed
+https://openalex.org/subfields/1706,Computer Science Applications,,,true,0,تطبيقات علوم الحاسوب قد تكون مساهمتها الأساسية حوسبية أو في القطاع التطبيقي. القطاعات المحتملة: S06 وقطاعات التطبيق الأخرى.,204,v0.2_proposed
+https://openalex.org/subfields/3202,Applied Psychology,,,true,1,تطبيقات علم النفس تمتد إلى الصحة والتعليم والعمل والسلوك الاجتماعي (S03 وS08 وS09 وS11).,191,v0.1_sample
+https://openalex.org/subfields/2308,"Management, Monitoring, Policy and Law",,,true,0,السياسات والإدارة والرصد والقانون البيئي تجمع بين البيئة والحوكمة. القطاعات المحتملة: S05 وS10.,185,v0.2_proposed
+https://openalex.org/subfields/3307,Human Factors and Ergonomics,,,true,0,العوامل البشرية وبيئة العمل تتقاطع مع الصحة والهندسة والسلوك البشري. القطاعات المحتملة: S03 وS07 وS11.,169,v0.2_proposed
+https://openalex.org/subfields/1109,Insect Science,,,true,0,علم الحشرات يشمل مكافحة الآفات والزراعة وعلم الحشرات الأساسي. القطاعات المحتملة: S04 وS12.,160,v0.2_proposed
+https://openalex.org/subfields/1907,Geology,,,true,1,الجيولوجيا العامة قد تتناول علوم الأرض الأساسية أو المياه الجوفية أو الموارد والتلوث (S12 وS01 وS02 وS05).,159,v0.1_sample
+https://openalex.org/subfields/2405,Parasitology,,,true,0,الطفيليات والفيروسات قد تتناول الصحة البشرية أو الحيوانية أو الآليات الأساسية. القطاعات المحتملة: S03 وS04 وS12.,155,v0.2_proposed
+https://openalex.org/subfields/3305,"Geography, Planning and Development",,,true,0,الجغرافيا والتخطيط والتنمية تشمل البيئة والتخطيط الحضري والجوانب الاجتماعية. القطاعات المحتملة: S05 وS07 وS11.,152,v0.2_proposed
+https://openalex.org/subfields/2303,Ecology,,,true,0,علم البيئة والنمذجة البيئية يجمعان بين البيئة التطبيقية والعلوم الحيوية الأساسية. القطاعات المحتملة: S05 وS12.,148,v0.2_proposed
+https://openalex.org/subfields/2406,Virology,,,true,0,الطفيليات والفيروسات قد تتناول الصحة البشرية أو الحيوانية أو الآليات الأساسية. القطاعات المحتملة: S03 وS04 وS12.,128,v0.2_proposed
+https://openalex.org/subfields/2911,Leadership and Management,,,true,0,القيادة والإدارة الصحية تجمع بين الصحة والإدارة. القطاعات المحتملة: S03 وS09.,120,v0.2_proposed
+https://openalex.org/subfields/1902,Atmospheric Science,,,true,0,أبحاث الجو تشمل المناخ وعلوم الغلاف الجوي الأساسية. القطاعات المحتملة: S05 وS12.,105,v0.2_proposed
+https://openalex.org/subfields/2402,Applied Microbiology and Biotechnology,,,true,0,الأحياء المجهرية التطبيقية والتقنيات الحيوية تمتد للطب والزراعة والصناعة والعلوم الأساسية. القطاعات المحتملة: S03 وS04 وS07 وS12.,105,v0.2_proposed
+https://openalex.org/subfields/3311,Safety Research,,,true,0,أبحاث السلامة تشمل صحة الأفراد والسلامة الهندسية والتنظيم. القطاعات المحتملة: S03 وS07 وS10.,96,v0.2_proposed
+https://openalex.org/subfields/1105,"Ecology, Evolution, Behavior and Systematics",,,true,0,يجمع بين البيئة والتطور والتصنيف الحيوي الأساسي. القطاعات المحتملة: S05 وS12.,86,v0.2_proposed
+https://openalex.org/subfields/1904,Earth-Surface Processes,,,true,0,عمليات سطح الأرض تتقاطع مع المياه والبيئة والجيولوجيا. القطاعات المحتملة: S01 وS05 وS12.,83,v0.2_proposed
+https://openalex.org/subfields/1100,General Agricultural and Biological Sciences,,,true,1,يجمع المجال العام بين العلوم الزراعية والأحياء الأساسية (S04 وS12).,81,v0.1_sample
+https://openalex.org/subfields/1506,Filtration and Separation,,,true,0,الترشيح والفصل قد يتناولان معالجة المياه أو العمليات الهندسية العامة. القطاعات المحتملة: S01 وS07.,72,v0.2_proposed
+https://openalex.org/subfields/1305,Biotechnology,,,true,0,التقنيات الحيوية تمتد للطب والزراعة والتصنيع والبحوث الأساسية. القطاعات المحتملة: S03 وS04 وS07 وS12.,63,v0.2_proposed
+https://openalex.org/subfields/2910,"Issues, ethics and legal aspects",,,true,0,أخلاقيات وقانون المهن الصحية تتقاطع مع القانون والحوكمة. القطاعات المحتملة: S03 وS10.,61,v0.2_proposed
+https://openalex.org/subfields/1503,Catalysis,,,true,0,الحفز قد يكون كيمياء أساسية أو تقنيات صناعية. القطاعات المحتملة: S07 وS12.,49,v0.2_proposed
+https://openalex.org/subfields/1104,Aquatic Science,,,true,0,العلوم المائية قد تتناول الموارد أو الإنتاج المائي أو البيئة أو الأحياء الأساسية. القطاعات المحتملة: S01 وS04 وS05 وS12.,47,v0.2_proposed
+https://openalex.org/subfields/3303,Development,,,true,0,التنمية تشمل جوانب اقتصادية وسياسات عامة واجتماعية. القطاعات المحتملة: S09 وS10 وS11.,43,v0.2_proposed
+https://openalex.org/subfields/3105,Instrumentation,,,true,0,أجهزة القياس قد تكون مساهمتها هندسية أو في علوم القياس الأساسية. القطاعات المحتملة: S07 وS12.,39,v0.2_proposed
+https://openalex.org/subfields/1800,General Decision Sciences,,,true,0,علوم القرار قد تتناول الحوسبة والإدارة والنمذجة الرياضية. القطاعات المحتملة: S06 وS09 وS12.,30,v0.2_proposed
+https://openalex.org/subfields/1910,Oceanography,,,true,0,علوم المحيطات تتقاطع مع الموارد المائية والبيئة وعلوم الأرض. القطاعات المحتملة: S01 وS05 وS12.,30,v0.2_proposed
+https://openalex.org/subfields/3404,Small Animals,,,true,0,طب وصحة الحيوان قد يتناولان الإنتاج الحيواني أو الأبحاث الأساسية أو حيوانات خارج نطاق الإنتاج. القطاعات المحتملة: S04 وS12 وقطاعات أخرى.,27,v0.2_proposed
+https://openalex.org/subfields/3206,Neuropsychology and Physiological Psychology,,,true,0,علم النفس العصبي والفسيولوجي يربط بين الصحة وعلم النفس والبيولوجيا. القطاعات المحتملة: S03 وS11 وS12.,24,v0.2_proposed
+https://openalex.org/subfields/2802,Behavioral Neuroscience,,,true,0,علم الأعصاب السلوكي والمعرفي يتقاطع مع الصحة وعلم النفس والآليات العصبية الأساسية. القطاعات المحتملة: S03 وS11 وS12.,22,v0.2_proposed
+https://openalex.org/subfields/2214,Media Technology,,,true,0,تقنيات الإعلام تجمع تقنيات الحوسبة والهندسة والإعلام. القطاعات المحتملة: S06 وS07 وS11.,19,v0.2_proposed
+https://openalex.org/subfields/1107,Forestry,,,true,0,الحراجة تشمل الإنتاج الزراعي/الحرجي والحفاظ على الغابات. القطاعات المحتملة: S04 وS05.,18,v0.2_proposed
+https://openalex.org/subfields/1504,Chemical Health and Safety,,,true,0,السلامة الكيميائية تشمل الصحة والبيئة والسلامة الصناعية. القطاعات المحتملة: S03 وS05 وS07.,14,v0.2_proposed
+https://openalex.org/subfields/1302,Aging,,,true,0,الشيخوخة تشمل الآليات الحيوية الأساسية والصحة. القطاعات المحتملة: S03 وS12.,6,v0.2_proposed
+https://openalex.org/subfields/2302,Ecological Modeling,,,true,0,علم البيئة والنمذجة البيئية يجمعان بين البيئة التطبيقية والعلوم الحيوية الأساسية. القطاعات المحتملة: S05 وS12.,5,v0.2_proposed
+https://openalex.org/subfields/3402,Equine,,,true,0,طب وصحة الحيوان قد يتناولان الإنتاج الحيواني أو الأبحاث الأساسية أو حيوانات خارج نطاق الإنتاج. القطاعات المحتملة: S04 وS12 وقطاعات أخرى.,5,v0.2_proposed
+https://openalex.org/subfields/1502,Bioengineering,,,true,0,الهندسة الحيوية قد تتجه إلى تطبيقات الطب أو الزراعة أو الهندسة أو العلوم الأساسية. القطاعات المحتملة: S03 وS04 وS07 وS12.,0,v0.2_proposed

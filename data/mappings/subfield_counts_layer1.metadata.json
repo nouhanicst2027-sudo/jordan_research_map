@@ -1,0 +1,79 @@
+{
+  "source": "https://api.openalex.org",
+  "retrieved_at_utc": "2026-12-28T22:27:23+00:00",
+  "filter": "authorships.institutions.country_code:JO,language:ar|en,publication_year:2016-2026",
+  "group_by": "primary_topic.subfield.id:include_unknown",
+  "scope": "DS-01 / DS-04 layer 1 only",
+  "api_total": 126382,
+  "missing_primary_subfield": 109,
+  "taxonomy_subfields": 252,
+  "observed_subfields": 249,
+  "partitions": [
+    {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "total": 48952,
+      "group_count": 88
+    },
+    {
+      "domain_id": "2",
+      "domain_name": "Social Sciences",
+      "total": 39651,
+      "group_count": 58
+    },
+    {
+      "domain_id": "4",
+      "domain_name": "Health Sciences",
+      "total": 28049,
+      "group_count": 62
+    },
+    {
+      "domain_id": "1",
+      "domain_name": "Life Sciences",
+      "total": 9621,
+      "group_count": 41
+    }
+  ],
+  "checks": {
+    "domain_counts_reconciled": true,
+    "first_page_reconciled": true,
+    "subfield_plus_missing_equal_total": true,
+    "extractor_replayed_against_captured_responses": true,
+    "original_mapping_99_rows_preserved": true
+  },
+  "completed_at_utc": "2026-12-28T22:29:30+00:00",
+  "retrieval_date_asia_amman": "2026-12-29",
+  "api_credential_used": false,
+  "baseline_source": "DS-01 data_profile.md (2026-12-16; 125,497 excluding 2027)",
+  "method": "Partition group_by responses by primary domain; no cursor continuation and no API key required.",
+  "original_mapping_blob_sha": "7f221d3e1403746a58359d4f30fda74314b6c1a6",
+  "mapping_metrics": {
+    "api_total": 126382,
+    "unknown": 109,
+    "taxonomy": 252,
+    "observed": 249,
+    "new": 153,
+    "ambiguous_fields": 56,
+    "observed_ambiguous": 55,
+    "ambiguous_works": 17235,
+    "mapped_works": 109038,
+    "sample_count": 200,
+    "sample_ambiguous": 31,
+    "sectors": {
+      "S04": 3,
+      "S11": 26,
+      "S12": 39,
+      "S03": 71,
+      "S09": 12,
+      "S07": 23,
+      "S06": 9,
+      "S02": 4,
+      "S05": 5,
+      "S01": 1,
+      "S08": 1,
+      "S10": 2
+    },
+    "ambiguous_pct": 13.637226820275039,
+    "needs_extra_pct": 13.723473279422702
+  }
+}

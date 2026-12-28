@@ -1,100 +1,253 @@
-subfield_id,subfield_name,sector_id,sector_name_ar,ambiguous,sample_work_count,reason
-https://openalex.org/subfields/1100,General Agricultural and Biological Sciences,,,true,1,يجمع المجال العام بين العلوم الزراعية والأحياء الأساسية (S04 وS12).
-https://openalex.org/subfields/1103,Animal Science and Zoology,,,true,1,يجمع المجال بين الإنتاج الحيواني وعلم الحيوان الأساسي (S04 وS12).
-https://openalex.org/subfields/1106,Food Science,S04,الزراعة والأمن الغذائي,false,2,
-https://openalex.org/subfields/1110,Plant Science,,,true,2,يشمل المجال أبحاث المحاصيل وعلم النبات الأساسي (S04 وS12).
-https://openalex.org/subfields/1203,Language and Linguistics,S11,العلوم الاجتماعية والإنسانية,false,3,
-https://openalex.org/subfields/1204,Archeology (arts and humanities),S11,العلوم الاجتماعية والإنسانية,false,1,
-https://openalex.org/subfields/1208,Literature and Literary Theory,S11,العلوم الاجتماعية والإنسانية,false,3,
-https://openalex.org/subfields/1212,Religious studies,S11,العلوم الاجتماعية والإنسانية,false,2,
-https://openalex.org/subfields/1306,Cancer Research,S03,الصحة والعلوم الطبية,false,2,
-https://openalex.org/subfields/1307,Cell Biology,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/1314,Physiology,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/1402,Accounting,S09,الاقتصاد والأعمال والريادة,false,5,
-https://openalex.org/subfields/1404,Management Information Systems,,,true,3,يجمع المجال بين إدارة الأعمال ونظم المعلومات والتحول الرقمي (S09 وS06).
-https://openalex.org/subfields/1405,Management of Technology and Innovation,S09,الاقتصاد والأعمال والريادة,false,1,
-https://openalex.org/subfields/1406,Marketing,S09,الاقتصاد والأعمال والريادة,false,2,
-https://openalex.org/subfields/1407,Organizational Behavior and Human Resource Management,S09,الاقتصاد والأعمال والريادة,false,3,
-https://openalex.org/subfields/1408,Strategy and Management,S09,الاقتصاد والأعمال والريادة,false,2,
-https://openalex.org/subfields/1409,"Tourism, Leisure and Hospitality Management",S09,الاقتصاد والأعمال والريادة,false,2,
-https://openalex.org/subfields/1507,Fluid Flow and Transfer Processes,S07,الهندسة والصناعة,false,1,
-https://openalex.org/subfields/1602,Analytical Chemistry,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/1604,Inorganic Chemistry,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/1605,Organic Chemistry,S12,العلوم الأساسية,false,2,
-https://openalex.org/subfields/1606,Physical and Theoretical Chemistry,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/1702,Artificial Intelligence,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,12,
-https://openalex.org/subfields/1705,Computer Networks and Communications,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,6,
-https://openalex.org/subfields/1707,Computer Vision and Pattern Recognition,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,1,
-https://openalex.org/subfields/1709,Human-Computer Interaction,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,1,
-https://openalex.org/subfields/1710,Information Systems,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,4,
-https://openalex.org/subfields/1712,Software,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,1,
-https://openalex.org/subfields/1802,Information Systems and Management,,,true,3,يجمع المجال بين نظم المعلومات وممارسات الإدارة واتخاذ القرار (S06 وS09).
-https://openalex.org/subfields/1803,Management Science and Operations Research,S09,الاقتصاد والأعمال والريادة,false,4,
-https://openalex.org/subfields/1906,Geochemistry and Petrology,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/1907,Geology,,,true,1,الجيولوجيا العامة قد تتناول علوم الأرض الأساسية أو المياه الجوفية أو الموارد والتلوث (S12 وS01 وS02 وS05).
-https://openalex.org/subfields/2000,"General Economics, Econometrics and Finance",S09,الاقتصاد والأعمال والريادة,false,2,
-https://openalex.org/subfields/2002,Economics and Econometrics,S09,الاقتصاد والأعمال والريادة,false,2,
-https://openalex.org/subfields/2003,Finance,S09,الاقتصاد والأعمال والريادة,false,2,
-https://openalex.org/subfields/2105,"Renewable Energy, Sustainability and the Environment",,,true,2,يجمع المجال صراحةً بين الطاقة المتجددة والاستدامة والبيئة (S02 وS05).
-https://openalex.org/subfields/2204,Biomedical Engineering,,,true,2,تتقاطع هندسة الأجهزة والمواد الطبية مع تطبيقاتها الصحية (S07 وS03).
-https://openalex.org/subfields/2205,Civil and Structural Engineering,S07,الهندسة والصناعة,false,3,
-https://openalex.org/subfields/2206,Computational Mechanics,S07,الهندسة والصناعة,false,1,
-https://openalex.org/subfields/2207,Control and Systems Engineering,S07,الهندسة والصناعة,false,1,
-https://openalex.org/subfields/2208,Electrical and Electronic Engineering,S07,الهندسة والصناعة,false,2,
-https://openalex.org/subfields/2209,Industrial and Manufacturing Engineering,S07,الهندسة والصناعة,false,2,
-https://openalex.org/subfields/2210,Mechanical Engineering,S07,الهندسة والصناعة,false,1,
-https://openalex.org/subfields/2211,Mechanics of Materials,S07,الهندسة والصناعة,false,1,
-https://openalex.org/subfields/2215,Building and Construction,S07,الهندسة والصناعة,false,2,
-https://openalex.org/subfields/2305,Environmental Engineering,,,true,3,يشمل المجال معالجة المياه والصرف والتحكم في التلوث وتصميم الأنظمة الهندسية (S01 وS05 وS07).
-https://openalex.org/subfields/2307,"Health, Toxicology and Mutagenesis",,,true,1,يجمع المجال بين الصحة والسمية الناتجة عن التعرض البيئي (S03 وS05).
-https://openalex.org/subfields/2311,Waste Management and Disposal,S05,البيئة والتغير المناخي,false,1,
-https://openalex.org/subfields/2312,Water Science and Technology,S01,المياه,false,2,
-https://openalex.org/subfields/2403,Immunology,S03,الصحة والعلوم الطبية,false,2,
-https://openalex.org/subfields/2502,Biomaterials,,,true,1,قد يكون التركيز على خصائص المواد الحيوية وتصنيعها أو تطبيقاتها الطبية (S07 وS03).
-https://openalex.org/subfields/2504,"Electronic, Optical and Magnetic Materials",S07,الهندسة والصناعة,false,1,
-https://openalex.org/subfields/2505,Materials Chemistry,S07,الهندسة والصناعة,false,7,
-https://openalex.org/subfields/2507,Polymers and Plastics,S07,الهندسة والصناعة,false,2,
-https://openalex.org/subfields/2508,"Surfaces, Coatings and Films",S07,الهندسة والصناعة,false,2,
-https://openalex.org/subfields/2604,Applied Mathematics,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/2608,Geometry and Topology,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/2611,Modeling and Simulation,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/2612,Numerical Analysis,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/2613,Statistics and Probability,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/2703,Anesthesiology and Pain Medicine,S03,الصحة والعلوم الطبية,false,2,
-https://openalex.org/subfields/2704,Biochemistry (medical),S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2705,Cardiology and Cardiovascular Medicine,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2707,Complementary and alternative medicine,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2715,Gastroenterology,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2718,Health Informatics,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2720,Hematology,S03,الصحة والعلوم الطبية,false,3,
-https://openalex.org/subfields/2728,Clinical Neurology,S03,الصحة والعلوم الطبية,false,2,
-https://openalex.org/subfields/2729,Obstetrics and Gynecology,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2730,Oncology,S03,الصحة والعلوم الطبية,false,6,
-https://openalex.org/subfields/2736,Pharmacology (medical),S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2738,Psychiatry and Mental health,S03,الصحة والعلوم الطبية,false,2,
-https://openalex.org/subfields/2739,"Public Health, Environmental and Occupational Health",S03,الصحة والعلوم الطبية,false,3,
-https://openalex.org/subfields/2740,Pulmonary and Respiratory Medicine,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2741,"Radiology, Nuclear Medicine and Imaging",S03,الصحة والعلوم الطبية,false,2,
-https://openalex.org/subfields/2746,Surgery,S03,الصحة والعلوم الطبية,false,3,
-https://openalex.org/subfields/2748,Urology,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/2916,Nutrition and Dietetics,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/3004,Pharmacology,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/3005,Toxicology,,,true,1,تشمل السمية تقييم العقاقير والتعرض البيئي (S03 وS05).
-https://openalex.org/subfields/3103,Astronomy and Astrophysics,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/3107,"Atomic and Molecular Physics, and Optics",S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/3109,Statistical and Nonlinear Physics,S12,العلوم الأساسية,false,1,
-https://openalex.org/subfields/3202,Applied Psychology,,,true,1,تطبيقات علم النفس تمتد إلى الصحة والتعليم والعمل والسلوك الاجتماعي (S03 وS08 وS09 وS11).
-https://openalex.org/subfields/3203,Clinical Psychology,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/3207,Social Psychology,S11,العلوم الاجتماعية والإنسانية,false,1,
-https://openalex.org/subfields/3304,Education,S08,التعليم,false,11,
-https://openalex.org/subfields/3308,Law,S10,القانون والحوكمة,false,4,
-https://openalex.org/subfields/3309,Library and Information Sciences,S11,العلوم الاجتماعية والإنسانية,false,1,
-https://openalex.org/subfields/3310,Linguistics and Language,S11,العلوم الاجتماعية والإنسانية,false,2,
-https://openalex.org/subfields/3312,Sociology and Political Science,,,true,4,يجمع المجال صراحةً بين علم الاجتماع ودراسة السياسة والحوكمة (S11 وS10).
-https://openalex.org/subfields/3313,Transportation,,,true,1,تتقاطع أبحاث النقل بين البنية التحتية واقتصاد النقل والتنقل الحضري (S07 وS09 وS11).
-https://openalex.org/subfields/3315,Communication,S11,العلوم الاجتماعية والإنسانية,false,1,
-https://openalex.org/subfields/3320,Political Science and International Relations,,,true,3,يشمل المجال الحوكمة والسياسة العامة وكذلك الدراسات السياسية والدولية الأوسع (S10 وS11).
-https://openalex.org/subfields/3322,Urban Studies,,,true,1,تتداخل الدراسات الحضرية مع التخطيط الهندسي والحوكمة والبحوث الاجتماعية (S07 وS10 وS11).
-https://openalex.org/subfields/3504,Oral Surgery,S03,الصحة والعلوم الطبية,false,1,
-https://openalex.org/subfields/3605,Health Information Management,S03,الصحة والعلوم الطبية,false,2,
-https://openalex.org/subfields/3612,"Physical Therapy, Sports Therapy and Rehabilitation",S03,الصحة والعلوم الطبية,false,1,
+subfield_id,subfield_name,sector_id,sector_name_ar,ambiguous,sample_work_count,reason,layer1_work_count,mapping_origin
+https://openalex.org/subfields/1100,General Agricultural and Biological Sciences,,,true,1,يجمع المجال العام بين العلوم الزراعية والأحياء الأساسية (S04 وS12).,81,v0.1_sample
+https://openalex.org/subfields/1102,Agronomy and Crop Science,S04,الزراعة والأمن الغذائي,false,0,إنتاج المحاصيل والبستنة والممارسات الزراعية.,122,v0.2_proposed
+https://openalex.org/subfields/1103,Animal Science and Zoology,,,true,1,يجمع المجال بين الإنتاج الحيواني وعلم الحيوان الأساسي (S04 وS12).,440,v0.1_sample
+https://openalex.org/subfields/1104,Aquatic Science,,,true,0,العلوم المائية قد تتناول الموارد أو الإنتاج المائي أو البيئة أو الأحياء الأساسية. القطاعات المحتملة: S01 وS04 وS05 وS12.,47,v0.2_proposed
+https://openalex.org/subfields/1105,"Ecology, Evolution, Behavior and Systematics",,,true,0,يجمع بين البيئة والتطور والتصنيف الحيوي الأساسي. القطاعات المحتملة: S05 وS12.,86,v0.2_proposed
+https://openalex.org/subfields/1106,Food Science,S04,الزراعة والأمن الغذائي,false,2,,845,v0.1_sample
+https://openalex.org/subfields/1107,Forestry,,,true,0,الحراجة تشمل الإنتاج الزراعي/الحرجي والحفاظ على الغابات. القطاعات المحتملة: S04 وS05.,18,v0.2_proposed
+https://openalex.org/subfields/1108,Horticulture,S04,الزراعة والأمن الغذائي,false,0,إنتاج المحاصيل والبستنة والممارسات الزراعية.,0,v0.2_proposed
+https://openalex.org/subfields/1109,Insect Science,,,true,0,علم الحشرات يشمل مكافحة الآفات والزراعة وعلم الحشرات الأساسي. القطاعات المحتملة: S04 وS12.,160,v0.2_proposed
+https://openalex.org/subfields/1110,Plant Science,,,true,2,يشمل المجال أبحاث المحاصيل وعلم النبات الأساسي (S04 وS12).,1489,v0.1_sample
+https://openalex.org/subfields/1111,Soil Science,,,true,0,علوم التربة تشمل خصوبة المحاصيل وتلوث التربة والبيئة. القطاعات المحتملة: S04 وS05.,231,v0.2_proposed
+https://openalex.org/subfields/1200,General Arts and Humanities,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,2,v0.2_proposed
+https://openalex.org/subfields/1202,History,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,251,v0.2_proposed
+https://openalex.org/subfields/1203,Language and Linguistics,S11,العلوم الاجتماعية والإنسانية,false,3,,1903,v0.1_sample
+https://openalex.org/subfields/1204,Archeology (arts and humanities),S11,العلوم الاجتماعية والإنسانية,false,1,,526,v0.1_sample
+https://openalex.org/subfields/1205,Classics,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,13,v0.2_proposed
+https://openalex.org/subfields/1206,Conservation,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,77,v0.2_proposed
+https://openalex.org/subfields/1207,History and Philosophy of Science,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,22,v0.2_proposed
+https://openalex.org/subfields/1208,Literature and Literary Theory,S11,العلوم الاجتماعية والإنسانية,false,3,,1363,v0.1_sample
+https://openalex.org/subfields/1209,Museology,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,31,v0.2_proposed
+https://openalex.org/subfields/1210,Music,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,60,v0.2_proposed
+https://openalex.org/subfields/1211,Philosophy,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,103,v0.2_proposed
+https://openalex.org/subfields/1212,Religious studies,S11,العلوم الاجتماعية والإنسانية,false,2,,1247,v0.1_sample
+https://openalex.org/subfields/1213,Visual Arts and Performing Arts,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,227,v0.2_proposed
+https://openalex.org/subfields/1302,Aging,,,true,0,الشيخوخة تشمل الآليات الحيوية الأساسية والصحة. القطاعات المحتملة: S03 وS12.,6,v0.2_proposed
+https://openalex.org/subfields/1303,Biochemistry,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,95,v0.2_proposed
+https://openalex.org/subfields/1304,Biophysics,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,58,v0.2_proposed
+https://openalex.org/subfields/1305,Biotechnology,,,true,0,التقنيات الحيوية تمتد للطب والزراعة والتصنيع والبحوث الأساسية. القطاعات المحتملة: S03 وS04 وS07 وS12.,63,v0.2_proposed
+https://openalex.org/subfields/1306,Cancer Research,S03,الصحة والعلوم الطبية,false,2,,539,v0.1_sample
+https://openalex.org/subfields/1307,Cell Biology,S12,العلوم الأساسية,false,1,,219,v0.1_sample
+https://openalex.org/subfields/1308,Clinical Biochemistry,S03,الصحة والعلوم الطبية,false,0,مجال طبي أو سريري أو دوائي محدد.,48,v0.2_proposed
+https://openalex.org/subfields/1309,Developmental Biology,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,12,v0.2_proposed
+https://openalex.org/subfields/1310,Endocrinology,S03,الصحة والعلوم الطبية,false,0,مجال طبي أو سريري أو دوائي محدد.,31,v0.2_proposed
+https://openalex.org/subfields/1311,Genetics,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,420,v0.2_proposed
+https://openalex.org/subfields/1312,Molecular Biology,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,1230,v0.2_proposed
+https://openalex.org/subfields/1313,Molecular Medicine,S03,الصحة والعلوم الطبية,false,0,مجال طبي أو سريري أو دوائي محدد.,45,v0.2_proposed
+https://openalex.org/subfields/1314,Physiology,S12,العلوم الأساسية,false,1,,24,v0.1_sample
+https://openalex.org/subfields/1315,Structural Biology,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,10,v0.2_proposed
+https://openalex.org/subfields/1402,Accounting,S09,الاقتصاد والأعمال والريادة,false,5,,2057,v0.1_sample
+https://openalex.org/subfields/1403,Business and International Management,S09,الاقتصاد والأعمال والريادة,false,0,إدارة الأعمال وعلاقات العمل.,68,v0.2_proposed
+https://openalex.org/subfields/1404,Management Information Systems,,,true,3,يجمع المجال بين إدارة الأعمال ونظم المعلومات والتحول الرقمي (S09 وS06).,1049,v0.1_sample
+https://openalex.org/subfields/1405,Management of Technology and Innovation,S09,الاقتصاد والأعمال والريادة,false,1,,479,v0.1_sample
+https://openalex.org/subfields/1406,Marketing,S09,الاقتصاد والأعمال والريادة,false,2,,1850,v0.1_sample
+https://openalex.org/subfields/1407,Organizational Behavior and Human Resource Management,S09,الاقتصاد والأعمال والريادة,false,3,,1661,v0.1_sample
+https://openalex.org/subfields/1408,Strategy and Management,S09,الاقتصاد والأعمال والريادة,false,2,,1812,v0.1_sample
+https://openalex.org/subfields/1409,"Tourism, Leisure and Hospitality Management",S09,الاقتصاد والأعمال والريادة,false,2,,382,v0.1_sample
+https://openalex.org/subfields/1410,Industrial relations,S09,الاقتصاد والأعمال والريادة,false,0,إدارة الأعمال وعلاقات العمل.,21,v0.2_proposed
+https://openalex.org/subfields/1502,Bioengineering,,,true,0,الهندسة الحيوية قد تتجه إلى تطبيقات الطب أو الزراعة أو الهندسة أو العلوم الأساسية. القطاعات المحتملة: S03 وS04 وS07 وS12.,0,v0.2_proposed
+https://openalex.org/subfields/1503,Catalysis,,,true,0,الحفز قد يكون كيمياء أساسية أو تقنيات صناعية. القطاعات المحتملة: S07 وS12.,49,v0.2_proposed
+https://openalex.org/subfields/1504,Chemical Health and Safety,,,true,0,السلامة الكيميائية تشمل الصحة والبيئة والسلامة الصناعية. القطاعات المحتملة: S03 وS05 وS07.,14,v0.2_proposed
+https://openalex.org/subfields/1506,Filtration and Separation,,,true,0,الترشيح والفصل قد يتناولان معالجة المياه أو العمليات الهندسية العامة. القطاعات المحتملة: S01 وS07.,72,v0.2_proposed
+https://openalex.org/subfields/1507,Fluid Flow and Transfer Processes,S07,الهندسة والصناعة,false,1,,913,v0.1_sample
+https://openalex.org/subfields/1508,Process Chemistry and Technology,S07,الهندسة والصناعة,false,0,هندسة العمليات والتقنيات الصناعية.,41,v0.2_proposed
+https://openalex.org/subfields/1602,Analytical Chemistry,S12,العلوم الأساسية,false,1,,440,v0.1_sample
+https://openalex.org/subfields/1603,Electrochemistry,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,32,v0.2_proposed
+https://openalex.org/subfields/1604,Inorganic Chemistry,S12,العلوم الأساسية,false,1,,287,v0.1_sample
+https://openalex.org/subfields/1605,Organic Chemistry,S12,العلوم الأساسية,false,2,,1063,v0.1_sample
+https://openalex.org/subfields/1606,Physical and Theoretical Chemistry,S12,العلوم الأساسية,false,1,,181,v0.1_sample
+https://openalex.org/subfields/1607,Spectroscopy,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,78,v0.2_proposed
+https://openalex.org/subfields/1702,Artificial Intelligence,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,12,,3913,v0.1_sample
+https://openalex.org/subfields/1703,Computational Theory and Mathematics,,,true,0,نظرية الحوسبة والرياضيات تجمع بين المجالين. القطاعات المحتملة: S06 وS12.,325,v0.2_proposed
+https://openalex.org/subfields/1704,Computer Graphics and Computer-Aided Design,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,0,مجال في الحوسبة ونظمها أو علوم الحاسوب النظرية.,92,v0.2_proposed
+https://openalex.org/subfields/1705,Computer Networks and Communications,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,6,,3232,v0.1_sample
+https://openalex.org/subfields/1706,Computer Science Applications,,,true,0,تطبيقات علوم الحاسوب قد تكون مساهمتها الأساسية حوسبية أو في القطاع التطبيقي. القطاعات المحتملة: S06 وقطاعات التطبيق الأخرى.,204,v0.2_proposed
+https://openalex.org/subfields/1707,Computer Vision and Pattern Recognition,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,1,,1905,v0.1_sample
+https://openalex.org/subfields/1708,Hardware and Architecture,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,0,مجال في الحوسبة ونظمها أو علوم الحاسوب النظرية.,335,v0.2_proposed
+https://openalex.org/subfields/1709,Human-Computer Interaction,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,1,,242,v0.1_sample
+https://openalex.org/subfields/1710,Information Systems,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,4,,3338,v0.1_sample
+https://openalex.org/subfields/1711,Signal Processing,,,true,0,معالجة الإشارات تتقاطع مع الخوارزميات والأنظمة الهندسية. القطاعات المحتملة: S06 وS07.,205,v0.2_proposed
+https://openalex.org/subfields/1712,Software,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,1,,472,v0.1_sample
+https://openalex.org/subfields/1800,General Decision Sciences,,,true,0,علوم القرار قد تتناول الحوسبة والإدارة والنمذجة الرياضية. القطاعات المحتملة: S06 وS09 وS12.,30,v0.2_proposed
+https://openalex.org/subfields/1802,Information Systems and Management,,,true,3,يجمع المجال بين نظم المعلومات وممارسات الإدارة واتخاذ القرار (S06 وS09).,1174,v0.1_sample
+https://openalex.org/subfields/1803,Management Science and Operations Research,S09,الاقتصاد والأعمال والريادة,false,4,,1767,v0.1_sample
+https://openalex.org/subfields/1804,"Statistics, Probability and Uncertainty",S12,العلوم الأساسية,false,0,الإحصاء والاحتمالات بوصفها أدوات رياضية أساسية.,108,v0.2_proposed
+https://openalex.org/subfields/1902,Atmospheric Science,,,true,0,أبحاث الجو تشمل المناخ وعلوم الغلاف الجوي الأساسية. القطاعات المحتملة: S05 وS12.,105,v0.2_proposed
+https://openalex.org/subfields/1904,Earth-Surface Processes,,,true,0,عمليات سطح الأرض تتقاطع مع المياه والبيئة والجيولوجيا. القطاعات المحتملة: S01 وS05 وS12.,83,v0.2_proposed
+https://openalex.org/subfields/1906,Geochemistry and Petrology,S12,العلوم الأساسية,false,1,,112,v0.1_sample
+https://openalex.org/subfields/1907,Geology,,,true,1,الجيولوجيا العامة قد تتناول علوم الأرض الأساسية أو المياه الجوفية أو الموارد والتلوث (S12 وS01 وS02 وS05).,159,v0.1_sample
+https://openalex.org/subfields/1908,Geophysics,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,116,v0.2_proposed
+https://openalex.org/subfields/1910,Oceanography,,,true,0,علوم المحيطات تتقاطع مع الموارد المائية والبيئة وعلوم الأرض. القطاعات المحتملة: S01 وS05 وS12.,30,v0.2_proposed
+https://openalex.org/subfields/1911,Paleontology,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,90,v0.2_proposed
+https://openalex.org/subfields/1912,Space and Planetary Science,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,7,v0.2_proposed
+https://openalex.org/subfields/2000,"General Economics, Econometrics and Finance",S09,الاقتصاد والأعمال والريادة,false,2,,413,v0.1_sample
+https://openalex.org/subfields/2002,Economics and Econometrics,S09,الاقتصاد والأعمال والريادة,false,2,,1283,v0.1_sample
+https://openalex.org/subfields/2003,Finance,S09,الاقتصاد والأعمال والريادة,false,2,,970,v0.1_sample
+https://openalex.org/subfields/2100,General Energy,S02,الطاقة والطاقة المتجددة,false,0,توليد الطاقة وهندسة الطاقة وتقنيات الوقود والطاقة النووية.,25,v0.2_proposed
+https://openalex.org/subfields/2102,Energy Engineering and Power Technology,S02,الطاقة والطاقة المتجددة,false,0,توليد الطاقة وهندسة الطاقة وتقنيات الوقود والطاقة النووية.,299,v0.2_proposed
+https://openalex.org/subfields/2103,Fuel Technology,S02,الطاقة والطاقة المتجددة,false,0,توليد الطاقة وهندسة الطاقة وتقنيات الوقود والطاقة النووية.,265,v0.2_proposed
+https://openalex.org/subfields/2104,Nuclear Energy and Engineering,S02,الطاقة والطاقة المتجددة,false,0,توليد الطاقة وهندسة الطاقة وتقنيات الوقود والطاقة النووية.,34,v0.2_proposed
+https://openalex.org/subfields/2105,"Renewable Energy, Sustainability and the Environment",,,true,2,يجمع المجال صراحةً بين الطاقة المتجددة والاستدامة والبيئة (S02 وS05).,1683,v0.1_sample
+https://openalex.org/subfields/2200,General Engineering,S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,1,v0.2_proposed
+https://openalex.org/subfields/2202,Aerospace Engineering,S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,276,v0.2_proposed
+https://openalex.org/subfields/2203,Automotive Engineering,S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,302,v0.2_proposed
+https://openalex.org/subfields/2204,Biomedical Engineering,,,true,2,تتقاطع هندسة الأجهزة والمواد الطبية مع تطبيقاتها الصحية (S07 وS03).,740,v0.1_sample
+https://openalex.org/subfields/2205,Civil and Structural Engineering,S07,الهندسة والصناعة,false,3,,1675,v0.1_sample
+https://openalex.org/subfields/2206,Computational Mechanics,S07,الهندسة والصناعة,false,1,,389,v0.1_sample
+https://openalex.org/subfields/2207,Control and Systems Engineering,S07,الهندسة والصناعة,false,1,,1273,v0.1_sample
+https://openalex.org/subfields/2208,Electrical and Electronic Engineering,S07,الهندسة والصناعة,false,2,,4402,v0.1_sample
+https://openalex.org/subfields/2209,Industrial and Manufacturing Engineering,S07,الهندسة والصناعة,false,2,,832,v0.1_sample
+https://openalex.org/subfields/2210,Mechanical Engineering,S07,الهندسة والصناعة,false,1,,1119,v0.1_sample
+https://openalex.org/subfields/2211,Mechanics of Materials,S07,الهندسة والصناعة,false,1,,318,v0.1_sample
+https://openalex.org/subfields/2212,Ocean Engineering,S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,54,v0.2_proposed
+https://openalex.org/subfields/2213,"Safety, Risk, Reliability and Quality",S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,356,v0.2_proposed
+https://openalex.org/subfields/2214,Media Technology,,,true,0,تقنيات الإعلام تجمع تقنيات الحوسبة والهندسة والإعلام. القطاعات المحتملة: S06 وS07 وS11.,19,v0.2_proposed
+https://openalex.org/subfields/2215,Building and Construction,S07,الهندسة والصناعة,false,2,,1363,v0.1_sample
+https://openalex.org/subfields/2216,Architecture,S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,136,v0.2_proposed
+https://openalex.org/subfields/2302,Ecological Modeling,,,true,0,علم البيئة والنمذجة البيئية يجمعان بين البيئة التطبيقية والعلوم الحيوية الأساسية. القطاعات المحتملة: S05 وS12.,5,v0.2_proposed
+https://openalex.org/subfields/2303,Ecology,,,true,0,علم البيئة والنمذجة البيئية يجمعان بين البيئة التطبيقية والعلوم الحيوية الأساسية. القطاعات المحتملة: S05 وS12.,148,v0.2_proposed
+https://openalex.org/subfields/2304,Environmental Chemistry,S05,البيئة والتغير المناخي,false,0,التلوث والكيمياء البيئية والتغير العالمي وحماية الطبيعة.,39,v0.2_proposed
+https://openalex.org/subfields/2305,Environmental Engineering,,,true,3,يشمل المجال معالجة المياه والصرف والتحكم في التلوث وتصميم الأنظمة الهندسية (S01 وS05 وS07).,496,v0.1_sample
+https://openalex.org/subfields/2306,Global and Planetary Change,S05,البيئة والتغير المناخي,false,0,التلوث والكيمياء البيئية والتغير العالمي وحماية الطبيعة.,273,v0.2_proposed
+https://openalex.org/subfields/2307,"Health, Toxicology and Mutagenesis",,,true,1,يجمع المجال بين الصحة والسمية الناتجة عن التعرض البيئي (S03 وS05).,288,v0.1_sample
+https://openalex.org/subfields/2308,"Management, Monitoring, Policy and Law",,,true,0,السياسات والإدارة والرصد والقانون البيئي تجمع بين البيئة والحوكمة. القطاعات المحتملة: S05 وS10.,185,v0.2_proposed
+https://openalex.org/subfields/2309,Nature and Landscape Conservation,S05,البيئة والتغير المناخي,false,0,التلوث والكيمياء البيئية والتغير العالمي وحماية الطبيعة.,23,v0.2_proposed
+https://openalex.org/subfields/2310,Pollution,S05,البيئة والتغير المناخي,false,0,التلوث والكيمياء البيئية والتغير العالمي وحماية الطبيعة.,277,v0.2_proposed
+https://openalex.org/subfields/2311,Waste Management and Disposal,S05,البيئة والتغير المناخي,false,1,,359,v0.1_sample
+https://openalex.org/subfields/2312,Water Science and Technology,S01,المياه,false,2,,1190,v0.1_sample
+https://openalex.org/subfields/2402,Applied Microbiology and Biotechnology,,,true,0,الأحياء المجهرية التطبيقية والتقنيات الحيوية تمتد للطب والزراعة والصناعة والعلوم الأساسية. القطاعات المحتملة: S03 وS04 وS07 وS12.,105,v0.2_proposed
+https://openalex.org/subfields/2403,Immunology,S03,الصحة والعلوم الطبية,false,2,,274,v0.1_sample
+https://openalex.org/subfields/2404,Microbiology,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,139,v0.2_proposed
+https://openalex.org/subfields/2405,Parasitology,,,true,0,الطفيليات والفيروسات قد تتناول الصحة البشرية أو الحيوانية أو الآليات الأساسية. القطاعات المحتملة: S03 وS04 وS12.,155,v0.2_proposed
+https://openalex.org/subfields/2406,Virology,,,true,0,الطفيليات والفيروسات قد تتناول الصحة البشرية أو الحيوانية أو الآليات الأساسية. القطاعات المحتملة: S03 وS04 وS12.,128,v0.2_proposed
+https://openalex.org/subfields/2500,General Materials Science,S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,37,v0.2_proposed
+https://openalex.org/subfields/2502,Biomaterials,,,true,1,قد يكون التركيز على خصائص المواد الحيوية وتصنيعها أو تطبيقاتها الطبية (S07 وS03).,586,v0.1_sample
+https://openalex.org/subfields/2503,Ceramics and Composites,S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,203,v0.2_proposed
+https://openalex.org/subfields/2504,"Electronic, Optical and Magnetic Materials",S07,الهندسة والصناعة,false,1,,568,v0.1_sample
+https://openalex.org/subfields/2505,Materials Chemistry,S07,الهندسة والصناعة,false,7,,2536,v0.1_sample
+https://openalex.org/subfields/2506,Metals and Alloys,S07,الهندسة والصناعة,false,0,مجال هندسي أو صناعي أو مواد هندسية.,119,v0.2_proposed
+https://openalex.org/subfields/2507,Polymers and Plastics,S07,الهندسة والصناعة,false,2,,414,v0.1_sample
+https://openalex.org/subfields/2508,"Surfaces, Coatings and Films",S07,الهندسة والصناعة,false,2,,73,v0.1_sample
+https://openalex.org/subfields/2602,Algebra and Number Theory,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,331,v0.2_proposed
+https://openalex.org/subfields/2604,Applied Mathematics,S12,العلوم الأساسية,false,1,,1549,v0.1_sample
+https://openalex.org/subfields/2605,Computational Mathematics,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,3,v0.2_proposed
+https://openalex.org/subfields/2607,Discrete Mathematics and Combinatorics,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,145,v0.2_proposed
+https://openalex.org/subfields/2608,Geometry and Topology,S12,العلوم الأساسية,false,1,,932,v0.1_sample
+https://openalex.org/subfields/2610,Mathematical Physics,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,184,v0.2_proposed
+https://openalex.org/subfields/2611,Modeling and Simulation,S12,العلوم الأساسية,false,1,,1165,v0.1_sample
+https://openalex.org/subfields/2612,Numerical Analysis,S12,العلوم الأساسية,false,1,,144,v0.1_sample
+https://openalex.org/subfields/2613,Statistics and Probability,S12,العلوم الأساسية,false,1,,675,v0.1_sample
+https://openalex.org/subfields/2614,Theoretical Computer Science,S06,تكنولوجيا المعلومات والذكاء الاصطناعي,false,0,مجال في الحوسبة ونظمها أو علوم الحاسوب النظرية.,56,v0.2_proposed
+https://openalex.org/subfields/2702,Anatomy,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,13,v0.2_proposed
+https://openalex.org/subfields/2703,Anesthesiology and Pain Medicine,S03,الصحة والعلوم الطبية,false,2,,256,v0.1_sample
+https://openalex.org/subfields/2704,Biochemistry (medical),S03,الصحة والعلوم الطبية,false,1,,124,v0.1_sample
+https://openalex.org/subfields/2705,Cardiology and Cardiovascular Medicine,S03,الصحة والعلوم الطبية,false,1,,1493,v0.1_sample
+https://openalex.org/subfields/2706,Critical Care and Intensive Care Medicine,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,292,v0.2_proposed
+https://openalex.org/subfields/2707,Complementary and alternative medicine,S03,الصحة والعلوم الطبية,false,1,,255,v0.1_sample
+https://openalex.org/subfields/2708,Dermatology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,322,v0.2_proposed
+https://openalex.org/subfields/2711,Emergency Medicine,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,217,v0.2_proposed
+https://openalex.org/subfields/2712,"Endocrinology, Diabetes and Metabolism",S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,1145,v0.2_proposed
+https://openalex.org/subfields/2713,Epidemiology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,546,v0.2_proposed
+https://openalex.org/subfields/2714,Family Practice,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,142,v0.2_proposed
+https://openalex.org/subfields/2715,Gastroenterology,S03,الصحة والعلوم الطبية,false,1,,474,v0.1_sample
+https://openalex.org/subfields/2716,Genetics (clinical),S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,114,v0.2_proposed
+https://openalex.org/subfields/2717,Geriatrics and Gerontology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,212,v0.2_proposed
+https://openalex.org/subfields/2718,Health Informatics,S03,الصحة والعلوم الطبية,false,1,,436,v0.1_sample
+https://openalex.org/subfields/2720,Hematology,S03,الصحة والعلوم الطبية,false,3,,765,v0.1_sample
+https://openalex.org/subfields/2721,Hepatology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,279,v0.2_proposed
+https://openalex.org/subfields/2723,Immunology and Allergy,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,22,v0.2_proposed
+https://openalex.org/subfields/2724,Internal Medicine,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,166,v0.2_proposed
+https://openalex.org/subfields/2725,Infectious Diseases,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,1235,v0.2_proposed
+https://openalex.org/subfields/2726,Microbiology (medical),S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,184,v0.2_proposed
+https://openalex.org/subfields/2727,Nephrology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,321,v0.2_proposed
+https://openalex.org/subfields/2728,Clinical Neurology,S03,الصحة والعلوم الطبية,false,2,,1101,v0.1_sample
+https://openalex.org/subfields/2729,Obstetrics and Gynecology,S03,الصحة والعلوم الطبية,false,1,,317,v0.1_sample
+https://openalex.org/subfields/2730,Oncology,S03,الصحة والعلوم الطبية,false,6,,2099,v0.1_sample
+https://openalex.org/subfields/2731,Ophthalmology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,669,v0.2_proposed
+https://openalex.org/subfields/2732,Orthopedics and Sports Medicine,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,445,v0.2_proposed
+https://openalex.org/subfields/2733,Otorhinolaryngology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,152,v0.2_proposed
+https://openalex.org/subfields/2734,Pathology and Forensic Medicine,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,233,v0.2_proposed
+https://openalex.org/subfields/2735,"Pediatrics, Perinatology and Child Health",S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,448,v0.2_proposed
+https://openalex.org/subfields/2736,Pharmacology (medical),S03,الصحة والعلوم الطبية,false,1,,324,v0.1_sample
+https://openalex.org/subfields/2737,Physiology (medical),S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,446,v0.2_proposed
+https://openalex.org/subfields/2738,Psychiatry and Mental health,S03,الصحة والعلوم الطبية,false,2,,527,v0.1_sample
+https://openalex.org/subfields/2739,"Public Health, Environmental and Occupational Health",S03,الصحة والعلوم الطبية,false,3,,2466,v0.1_sample
+https://openalex.org/subfields/2740,Pulmonary and Respiratory Medicine,S03,الصحة والعلوم الطبية,false,1,,788,v0.1_sample
+https://openalex.org/subfields/2741,"Radiology, Nuclear Medicine and Imaging",S03,الصحة والعلوم الطبية,false,2,,791,v0.1_sample
+https://openalex.org/subfields/2742,Rehabilitation,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,162,v0.2_proposed
+https://openalex.org/subfields/2743,Reproductive Medicine,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,346,v0.2_proposed
+https://openalex.org/subfields/2745,Rheumatology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,221,v0.2_proposed
+https://openalex.org/subfields/2746,Surgery,S03,الصحة والعلوم الطبية,false,3,,2140,v0.1_sample
+https://openalex.org/subfields/2747,Transplantation,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,23,v0.2_proposed
+https://openalex.org/subfields/2748,Urology,S03,الصحة والعلوم الطبية,false,1,,519,v0.1_sample
+https://openalex.org/subfields/2802,Behavioral Neuroscience,,,true,0,علم الأعصاب السلوكي والمعرفي يتقاطع مع الصحة وعلم النفس والآليات العصبية الأساسية. القطاعات المحتملة: S03 وS11 وS12.,22,v0.2_proposed
+https://openalex.org/subfields/2803,Biological Psychiatry,S03,الصحة والعلوم الطبية,false,0,مجال طبي أو سريري أو دوائي محدد.,10,v0.2_proposed
+https://openalex.org/subfields/2804,Cellular and Molecular Neuroscience,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,157,v0.2_proposed
+https://openalex.org/subfields/2805,Cognitive Neuroscience,,,true,0,علم الأعصاب السلوكي والمعرفي يتقاطع مع الصحة وعلم النفس والآليات العصبية الأساسية. القطاعات المحتملة: S03 وS11 وS12.,445,v0.2_proposed
+https://openalex.org/subfields/2806,Developmental Neuroscience,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,16,v0.2_proposed
+https://openalex.org/subfields/2807,Endocrine and Autonomic Systems,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,61,v0.2_proposed
+https://openalex.org/subfields/2808,Neurology,S03,الصحة والعلوم الطبية,false,0,مجال طبي أو سريري أو دوائي محدد.,128,v0.2_proposed
+https://openalex.org/subfields/2809,Sensory Systems,S12,العلوم الأساسية,false,0,التركيز الاسمي على الآليات أو العلوم الحيوية الأساسية؛ التصنيف المباشر مبدئي وفق الدليل.,61,v0.2_proposed
+https://openalex.org/subfields/2910,"Issues, ethics and legal aspects",,,true,0,أخلاقيات وقانون المهن الصحية تتقاطع مع القانون والحوكمة. القطاعات المحتملة: S03 وS10.,61,v0.2_proposed
+https://openalex.org/subfields/2911,Leadership and Management,,,true,0,القيادة والإدارة الصحية تجمع بين الصحة والإدارة. القطاعات المحتملة: S03 وS09.,120,v0.2_proposed
+https://openalex.org/subfields/2916,Nutrition and Dietetics,S03,الصحة والعلوم الطبية,false,1,,502,v0.1_sample
+https://openalex.org/subfields/2922,Research and Theory,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,362,v0.2_proposed
+https://openalex.org/subfields/3002,Drug Discovery,S03,الصحة والعلوم الطبية,false,0,مجال طبي أو سريري أو دوائي محدد.,415,v0.2_proposed
+https://openalex.org/subfields/3003,Pharmaceutical Science,S03,الصحة والعلوم الطبية,false,0,مجال طبي أو سريري أو دوائي محدد.,623,v0.2_proposed
+https://openalex.org/subfields/3004,Pharmacology,S03,الصحة والعلوم الطبية,false,1,,326,v0.1_sample
+https://openalex.org/subfields/3005,Toxicology,,,true,1,تشمل السمية تقييم العقاقير والتعرض البيئي (S03 وS05).,237,v0.1_sample
+https://openalex.org/subfields/3102,Acoustics and Ultrasonics,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,32,v0.2_proposed
+https://openalex.org/subfields/3103,Astronomy and Astrophysics,S12,العلوم الأساسية,false,1,,261,v0.1_sample
+https://openalex.org/subfields/3104,Condensed Matter Physics,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,107,v0.2_proposed
+https://openalex.org/subfields/3105,Instrumentation,,,true,0,أجهزة القياس قد تكون مساهمتها هندسية أو في علوم القياس الأساسية. القطاعات المحتملة: S07 وS12.,39,v0.2_proposed
+https://openalex.org/subfields/3106,Nuclear and High Energy Physics,S12,العلوم الأساسية,false,0,مجال كيميائي أو فيزيائي أو رياضي أو من علوم الأرض الأساسية.,336,v0.2_proposed
+https://openalex.org/subfields/3107,"Atomic and Molecular Physics, and Optics",S12,العلوم الأساسية,false,1,,536,v0.1_sample
+https://openalex.org/subfields/3108,Radiation,,,true,0,الإشعاع يتقاطع مع الطاقة والتطبيقات الطبية والفيزياء. القطاعات المحتملة: S02 وS03 وS12.,320,v0.2_proposed
+https://openalex.org/subfields/3109,Statistical and Nonlinear Physics,S12,العلوم الأساسية,false,1,,622,v0.1_sample
+https://openalex.org/subfields/3200,General Psychology,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,1,v0.2_proposed
+https://openalex.org/subfields/3202,Applied Psychology,,,true,1,تطبيقات علم النفس تمتد إلى الصحة والتعليم والعمل والسلوك الاجتماعي (S03 وS08 وS09 وS11).,191,v0.1_sample
+https://openalex.org/subfields/3203,Clinical Psychology,S03,الصحة والعلوم الطبية,false,1,,1666,v0.1_sample
+https://openalex.org/subfields/3204,Developmental and Educational Psychology,,,true,0,علم النفس النمائي والتربوي يجمع بين التعليم وعلم النفس. القطاعات المحتملة: S08 وS11.,1081,v0.2_proposed
+https://openalex.org/subfields/3205,Experimental and Cognitive Psychology,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,575,v0.2_proposed
+https://openalex.org/subfields/3206,Neuropsychology and Physiological Psychology,,,true,0,علم النفس العصبي والفسيولوجي يربط بين الصحة وعلم النفس والبيولوجيا. القطاعات المحتملة: S03 وS11 وS12.,24,v0.2_proposed
+https://openalex.org/subfields/3207,Social Psychology,S11,العلوم الاجتماعية والإنسانية,false,1,,753,v0.1_sample
+https://openalex.org/subfields/3300,General Social Sciences,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,22,v0.2_proposed
+https://openalex.org/subfields/3302,Archeology,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,47,v0.2_proposed
+https://openalex.org/subfields/3303,Development,,,true,0,التنمية تشمل جوانب اقتصادية وسياسات عامة واجتماعية. القطاعات المحتملة: S09 وS10 وS11.,43,v0.2_proposed
+https://openalex.org/subfields/3304,Education,S08,التعليم,false,11,,5606,v0.1_sample
+https://openalex.org/subfields/3305,"Geography, Planning and Development",,,true,0,الجغرافيا والتخطيط والتنمية تشمل البيئة والتخطيط الحضري والجوانب الاجتماعية. القطاعات المحتملة: S05 وS07 وS11.,152,v0.2_proposed
+https://openalex.org/subfields/3306,Health,S03,الصحة والعلوم الطبية,false,0,مجال الصحة.,623,v0.2_proposed
+https://openalex.org/subfields/3307,Human Factors and Ergonomics,,,true,0,العوامل البشرية وبيئة العمل تتقاطع مع الصحة والهندسة والسلوك البشري. القطاعات المحتملة: S03 وS07 وS11.,169,v0.2_proposed
+https://openalex.org/subfields/3308,Law,S10,القانون والحوكمة,false,4,,1903,v0.1_sample
+https://openalex.org/subfields/3309,Library and Information Sciences,S11,العلوم الاجتماعية والإنسانية,false,1,,333,v0.1_sample
+https://openalex.org/subfields/3310,Linguistics and Language,S11,العلوم الاجتماعية والإنسانية,false,2,,682,v0.1_sample
+https://openalex.org/subfields/3311,Safety Research,,,true,0,أبحاث السلامة تشمل صحة الأفراد والسلامة الهندسية والتنظيم. القطاعات المحتملة: S03 وS07 وS10.,96,v0.2_proposed
+https://openalex.org/subfields/3312,Sociology and Political Science,,,true,4,يجمع المجال صراحةً بين علم الاجتماع ودراسة السياسة والحوكمة (S11 وS10).,2120,v0.1_sample
+https://openalex.org/subfields/3313,Transportation,,,true,1,تتقاطع أبحاث النقل بين البنية التحتية واقتصاد النقل والتنقل الحضري (S07 وS09 وS11).,210,v0.1_sample
+https://openalex.org/subfields/3314,Anthropology,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,46,v0.2_proposed
+https://openalex.org/subfields/3315,Communication,S11,العلوم الاجتماعية والإنسانية,false,1,,532,v0.1_sample
+https://openalex.org/subfields/3316,Cultural Studies,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,120,v0.2_proposed
+https://openalex.org/subfields/3317,Demography,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,88,v0.2_proposed
+https://openalex.org/subfields/3318,Gender Studies,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,328,v0.2_proposed
+https://openalex.org/subfields/3319,Life-span and Life-course Studies,S11,العلوم الاجتماعية والإنسانية,false,0,مجال إنساني أو اجتماعي؛ التراث والحفظ هنا ضمن حقل الفنون والإنسانيات.,20,v0.2_proposed
+https://openalex.org/subfields/3320,Political Science and International Relations,,,true,3,يشمل المجال الحوكمة والسياسة العامة وكذلك الدراسات السياسية والدولية الأوسع (S10 وS11).,911,v0.1_sample
+https://openalex.org/subfields/3321,Public Administration,S10,القانون والحوكمة,false,0,الإدارة العامة والحوكمة وفق دليل AI-03.,56,v0.2_proposed
+https://openalex.org/subfields/3322,Urban Studies,,,true,1,تتداخل الدراسات الحضرية مع التخطيط الهندسي والحوكمة والبحوث الاجتماعية (S07 وS10 وS11).,304,v0.1_sample
+https://openalex.org/subfields/3402,Equine,,,true,0,طب وصحة الحيوان قد يتناولان الإنتاج الحيواني أو الأبحاث الأساسية أو حيوانات خارج نطاق الإنتاج. القطاعات المحتملة: S04 وS12 وقطاعات أخرى.,5,v0.2_proposed
+https://openalex.org/subfields/3404,Small Animals,,,true,0,طب وصحة الحيوان قد يتناولان الإنتاج الحيواني أو الأبحاث الأساسية أو حيوانات خارج نطاق الإنتاج. القطاعات المحتملة: S04 وS12 وقطاعات أخرى.,27,v0.2_proposed
+https://openalex.org/subfields/3500,General Dentistry,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,653,v0.2_proposed
+https://openalex.org/subfields/3504,Oral Surgery,S03,الصحة والعلوم الطبية,false,1,,514,v0.1_sample
+https://openalex.org/subfields/3505,Orthodontics,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,135,v0.2_proposed
+https://openalex.org/subfields/3506,Periodontics,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,134,v0.2_proposed
+https://openalex.org/subfields/3600,General Health Professions,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,677,v0.2_proposed
+https://openalex.org/subfields/3603,Complementary and Manual Therapy,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,9,v0.2_proposed
+https://openalex.org/subfields/3604,Emergency Medical Services,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,64,v0.2_proposed
+https://openalex.org/subfields/3605,Health Information Management,S03,الصحة والعلوم الطبية,false,2,,654,v0.1_sample
+https://openalex.org/subfields/3607,Medical Laboratory Technology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,35,v0.2_proposed
+https://openalex.org/subfields/3608,Medical Terminology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,2,v0.2_proposed
+https://openalex.org/subfields/3609,Occupational Therapy,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,97,v0.2_proposed
+https://openalex.org/subfields/3611,Pharmacy,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,317,v0.2_proposed
+https://openalex.org/subfields/3612,"Physical Therapy, Sports Therapy and Rehabilitation",S03,الصحة والعلوم الطبية,false,1,,338,v0.1_sample
+https://openalex.org/subfields/3614,Radiological and Ultrasound Technology,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,0,v0.2_proposed
+https://openalex.org/subfields/3616,Speech and Hearing,S03,الصحة والعلوم الطبية,false,0,مجال من الطب أو التمريض أو طب الأسنان أو المهن الصحية؛ التصنيف حسب مساهمته الصحية المبدئية.,113,v0.2_proposed
