@@ -4,7 +4,7 @@ AI-03 — Research Sector Labeling Guide
 
 Status: Draft for team review (Abdulkareem and Ayman).
 
-Scope: Jordan Research Map, Epoch 1.
+Scope: Jordan Research Map, Epoch 1. BIT-01 v0.3 restricts the project population to Arabic/English works published in 2016–2026 inclusive. Scope is enforced upstream; year and language do not change the sector taxonomy.
 
 
 
@@ -12,7 +12,7 @@ Scope: Jordan Research Map, Epoch 1.
 
 
 
-Assign exactly one primary sector to each research work using a consistent, reviewable methodology. The taxonomy follows the current BIT-01 draft and must be approved before production classification.
+Assign exactly one primary sector to each research work using a consistent, reviewable methodology. The taxonomy follows BIT-01 v0.3 and must be approved before production classification.
 
 
 
@@ -80,6 +80,14 @@ OTHER	Other	أخرى	Works that genuinely fall outside all twelve sectors.
 
 \- Legal research: S10. Apply legal subcategories separately when relevant.
 
+\- Political science/sociology: S10 for governance, law or policy; S11 for social behavior and institutions.
+
+\- Materials chemistry: S07 for industrial materials/design; S12 for fundamental chemistry.
+
+\- Modeling and simulation / operations research: choose the research objective (S12 for mathematical theory, S07 for engineering, S06 for general computational methods, S09 for business decisions), not the method alone.
+
+\- Health informatics: S03 for healthcare outcomes; S06 for general computing or information-system methods.
+
 5\. Ambiguous and missing classifications
 
 
@@ -108,7 +116,12 @@ The AI-04 classification endpoint returns a JSON object containing one sector co
 
 
 
-Keep predicted, manual and final sector labels separate. Retain the classification method and review status.
+Keep predicted, manual and final sector labels separate, consistent with DS-03. A predicted sector is not automatically a verified final label. Preserve model_name and classified_at when available. Store confidence as NULL if no calibrated score is provided; never invent it.
+
+Proposed workflow for team agreement (not yet database constraints or API changes):
+- classification_method: direct_mapping / model / manual; records the method used for the final decision.
+- review_status: pending / approved / needs_review. Conflicting or insufficient evidence must stay pending/needs_review until resolved; leave final sector NULL if unresolved.
+- For K15 compare independently labeled human references against model predictions, not predictions copied into manual labels. Agree on handling missing references/predictions before evaluating the separate 100-work set.
 
 
 
@@ -128,5 +141,5 @@ Acceptance criterion: at least 8 out of 10 matching labels. Record disagreements
 
 
 
-Review outcome: Pending.
+Review outcome (2026-12-27): Abdulkareem and Ayman independently compared 10 works by OpenAlex Work ID; 10/10 matching primary sectors (100%), zero disagreements. The 8/10 acceptance threshold was achieved. This is inter-reviewer agreement, not AI accuracy. Formal team approval and merge of PR #6 are still pending.
 
