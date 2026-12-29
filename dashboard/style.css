@@ -1,0 +1,43 @@
+<style>
+:root {color-scheme:light;}
+html, body, .stApp {font-family: Tahoma, Arial, "Noto Sans Arabic", sans-serif !important;}
+.stApp {
+  background:#edf4f3; color:#17323e;
+}
+[data-testid="stAppViewContainer"] {flex-direction:row-reverse;}
+[data-testid="stMain"] {direction:rtl;}
+[data-testid="stMainBlockContainer"] {padding:2rem 2.2rem 2rem; max-width:1500px;}
+[data-testid="stHeader"] {background:transparent;}
+[data-testid="stSidebar"] {direction:rtl;background:#142e3a;}
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] {background:#142e3a;}
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] * {color:#eef7f6;}
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] input {color:#eef7f6;}
+[data-testid="stSidebar"] label {text-align:right;}
+[data-testid="stSidebar"] [role="radiogroup"] {gap:5px;}
+[data-testid="stSidebar"] [role="radio"] {accent-color:#83d1bb;}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {color:#c5dfdf;}
+[data-testid="stMain"] [data-testid="stMarkdownContainer"] {direction:rtl;text-align:right;}
+[data-testid="stMain"] [data-testid="stHorizontalBlock"] {direction:rtl;}
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"] > div {direction:rtl;}
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"] {border-radius:12px;background:#fff;}
+[data-testid="stMain"] [data-testid="stMetric"] {direction:rtl;text-align:right;}
+[data-testid="stMain"] h1 {font-size:2rem;line-height:1.5;letter-spacing:0;color:#153340;}
+[data-testid="stMain"] h2 {font-size:1.18rem;line-height:1.6;letter-spacing:0;color:#153340;}
+[data-testid="stMain"] h3 {font-size:1.04rem;line-height:1.6;letter-spacing:0;color:#153340;}
+[data-testid="stMain"] [data-testid="stCaptionContainer"],
+[data-testid="stMain"] [data-testid="stCaptionContainer"] p {direction:rtl;text-align:right;color:#526b73;}
+[data-testid="stMain"] :is(h1,h2,h3,h4,p,label,button,input,textarea),
+[data-testid="stSidebar"] :is(h1,h2,h3,h4,p,label,button,input,textarea) {font-family:Tahoma, Arial, "Noto Sans Arabic", sans-serif !important;}
+[data-testid="stMain"] [data-testid="stPlotlyChart"] {direction:ltr;}
+[data-testid="stMain"] [data-baseweb="select"] {direction:rtl;text-align:right;}
+.brand-title {font-size:1.35rem;font-weight:750;line-height:1.6;color:#fff!important;}
+.brand-subtitle {font-size:.81rem;color:#a8c8cb!important;margin-top:.1rem;}
+.scope {font-size:.86rem;color:#526b73;padding:.1rem 0 .75rem;border-bottom:1px solid #cfdfdf;}
+.kpi-code {display:inline-block;color:#176f67;background:#e1f1ed;font-size:.78rem;font-weight:bold;padding:2px 9px;border-radius:5px;}
+.status-note {background:#f5f8f7;border:1px dashed #c2d3d2;border-radius:8px;padding:13px;color:#496068;min-height:75px;line-height:1.75;}
+.status-note strong {color:#355d60;}
+.total-note {font-weight:700;color:#116c60;font-size:.93rem;}
+.source-note {color:#805515;background:#fff2d8;border-radius:5px;padding:4px 8px;font-size:.82rem;display:inline-block;}
+.api-note {color:#176f67;background:#e1f1ed;border-radius:5px;padding:4px 8px;font-size:.82rem;display:inline-block;}
+.footer {font-size:.78rem;color:#526b73;border-top:1px solid #d5e3e1;padding-top:.7rem;}
+</style>
