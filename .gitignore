@@ -1,0 +1,14 @@
+
+# Secrets
+key.txt
+.env
+-files key.txt
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Harvested data
+data/raw/
+logs/

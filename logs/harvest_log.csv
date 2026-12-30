@@ -1,0 +1,4 @@
+timestamp,layer,expected_count,collected_count,status
+2026-12-30T19:55:22.804571+00:00,layer1,126595,600,test_partial
+2026-12-30T20:07:28.911794+00:00,layer1,126595,1000,test_partial
+2026-12-30T20:52:02.816114+00:00,layer1,126595,126595,completed

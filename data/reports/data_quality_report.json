@@ -1,0 +1,33 @@
+{
+    "source": "OpenAlex",
+    "scope": "Layer 1 - Jordanian institutions",
+    "period": "2016-2026",
+    "total_unique_works": 126595,
+    "duplicates": 0,
+    "unique_subfields": 249,
+    "missing_subfield": 110,
+    "missing_subfield_pct": 0.09,
+    "missing_abstract": 24694,
+    "missing_abstract_pct": 19.51,
+    "missing_affiliation": 0,
+    "missing_affiliation_pct": 0.0,
+    "missing_topic": 110,
+    "missing_topic_pct": 0.09,
+    "language_distribution": {
+        "en": 119769,
+        "ar": 6826
+    },
+    "year_distribution": {
+        "2016": 4167,
+        "2017": 4797,
+        "2018": 5746,
+        "2019": 6865,
+        "2020": 8378,
+        "2021": 9322,
+        "2022": 11478,
+        "2023": 14045,
+        "2024": 17466,
+        "2025": 21255,
+        "2026": 23076
+    }
+}
